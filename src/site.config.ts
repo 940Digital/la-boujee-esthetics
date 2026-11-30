@@ -256,8 +256,6 @@ export type Service = {
   intro: string[];
   offerings: Offering[];
   expect: { title: string; body: string }[];
-  before: string[];
-  after: string[];
   related: ServiceSlug[];
   image: ImageSlot;
   /** Optional figure shown beside the intro, with a short caption. */
@@ -330,16 +328,6 @@ export const services: Service[] = [
       { title: "The treatment", body: "Each step suits your skin. Peels are applied and watched closely." },
       { title: "Home care notes", body: "Simple guidance on what to use, and what to skip, for the next few days." },
     ],
-    before: [
-      "Come with a clean face if you can, though makeup can be removed at the start.",
-      "Mention any prescription skincare, retinoids, allergies or recent sun exposure.",
-      "Before a peel, pause retinoids and strong exfoliants for several days, or as advised.",
-    ],
-    after: [
-      "Skip heavy makeup for the rest of the day.",
-      "Wear sunscreen daily, and go easy on strong actives for a few days.",
-      "After a peel, let any flaking happen on its own. Don't pick or scrub.",
-    ],
     related: ["brows-and-lashes", "waxing"],
     image: {
       src: "/photos/facials-cream-mask.jpg",
@@ -406,14 +394,6 @@ export const services: Service[] = [
       { title: "Quick, careful work", body: "Small sections, steady hands, and skin held taut to keep it comfortable." },
       { title: "Soothing finish", body: "A calming product to settle skin, and notes on preventing ingrown hairs." },
     ],
-    before: [
-      "Let hair grow to roughly a quarter inch, about two to three weeks after shaving.",
-      "Skip exfoliating and retinoids on the area for a few days beforehand.",
-    ],
-    after: [
-      "Avoid hot baths, saunas and workouts for about a day.",
-      "Start gentle exfoliation after a couple of days to help prevent ingrown hairs.",
-    ],
     related: ["brows-and-lashes", "facials"],
     image: {
       src: "/photos/waxing-warm-wax.jpg",
@@ -476,15 +456,6 @@ export const services: Service[] = [
       { title: "Settle in", body: "You'll rest with eyes closed for most of a lash or brow appointment." },
       { title: "Shape and color", body: "Lashes are lifted over a soft shield, and tint is matched and timed with skin protected." },
       { title: "A clean finish", body: "Excess tint removed, a conditioning step, and care notes for the next day." },
-    ],
-    before: [
-      "Remove contact lenses and come without eye makeup for lash work.",
-      "Skip the lash curler and waterproof mascara the day before a lift.",
-      "Let me know about any sensitivity to hair dye. A patch test may be recommended.",
-    ],
-    after: [
-      "Keep lashes and brows dry, and avoid steam, for about a day.",
-      "Skip oil-based products around the eyes while a lift or tint settles.",
     ],
     related: ["facials", "waxing"],
     image: {

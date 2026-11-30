@@ -215,36 +215,6 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
         </div>
       </section>
 
-      {/* Before and after */}
-      <section aria-labelledby="care" className="bg-pearl py-20 text-ink md:py-28">
-        <div className="mx-auto max-w-[1240px] px-6 md:px-10">
-          <Reveal>
-            <h2 id="care" className="display text-[clamp(2.2rem,1.5rem+2.6vw,3.8rem)]">
-              Before and After
-            </h2>
-          </Reveal>
-          <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-16">
-            {[
-              { title: "Before your appointment", items: s.before },
-              { title: "Aftercare", items: s.after },
-            ].map((col, ci) => (
-              <Reveal key={col.title} delay={ci * 0.1}>
-                <div className="border-t-2 border-ink pt-4">
-                  <h3 className="kicker text-rose-ink">{col.title}</h3>
-                  <ul className="mt-3">
-                    {col.items.map((t) => (
-                      <li key={t} className="border-b border-ink/12 py-3.5 text-graphite">
-                        {t}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* The other two treatment pages */}
       <section aria-labelledby="related" className="bg-pearl-2 py-20 md:py-28">
         <div className="mx-auto max-w-[1240px] px-6 md:px-10">
