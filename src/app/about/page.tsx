@@ -4,7 +4,7 @@ import { BookButton } from "@/components/BookButton";
 import { ImageSlot } from "@/components/ImageSlot";
 import { JsonLd } from "@/components/JsonLd";
 import { Reviews } from "@/components/Reviews";
-import { Curtain, Reveal, RuleDraw, Stagger, StaggerItem } from "@/components/motion";
+import { Curtain, Reveal, RuleDraw } from "@/components/motion";
 import { Opener } from "@/components/editorial/Opener";
 import { CloseUp } from "@/components/editorial/Spreads";
 import { lowerFirst, portraitIsPlaceholder, shown } from "@/lib/site";
@@ -16,12 +16,6 @@ export const metadata = pageMetadata({
     "Meet Laurel Porter, a licensed and insured Texas esthetician with a studio in Denton and home visits across Denton County. A solo practice.",
   path: "/about",
 });
-
-const pillars = [
-  { title: "Licensed and insured", body: "Licensed by the State of Texas and insured, in the studio and at your home." },
-  { title: "Personal", body: "It's just me, so every appointment is one-on-one." },
-  { title: "Convenient", body: "A studio in Denton, and home visits across the area with no travel fee." },
-];
 
 export default function AboutPage() {
   const bio = shown(business.OWNER_BIO);
@@ -80,50 +74,21 @@ export default function AboutPage() {
               </div>
             </Reveal>
             <Reveal delay={0.15}>
-              <p className="mt-8 max-w-[62ch] text-ink">
-                See{" "}
-                <Link href="/services" className="text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
-                  my services and prices
+              <p className="mt-8 flex flex-wrap gap-x-8 gap-y-2">
+                <Link href="/services" className="inline-flex min-h-11 items-center text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
+                  Services and prices
                 </Link>
-                , or how{" "}
-                <Link href="/mobile-service" className="text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
-                  home visits work
+                <Link href="/mobile-service" className="inline-flex min-h-11 items-center text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
+                  How home visits work
                 </Link>
-                .
               </p>
             </Reveal>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="why" className="relative overflow-hidden bg-ink py-20 text-pearl md:py-28">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0"
-          style={{ background: "radial-gradient(ellipse 60% 50% at 50% 100%, rgba(212,80,140,0.2), transparent 70%)" }}
-        />
-        <div className="relative mx-auto max-w-[1240px] px-6 md:px-10">
-          <Reveal className="text-center">
-            <h2 id="why" className="display text-[clamp(2.4rem,1.6rem+3vw,4.4rem)] italic">
-              Why clients choose Lá&nbsp;Boujee
-            </h2>
-          </Reveal>
-          <Stagger className="mt-12 grid md:grid-cols-3">
-            {pillars.map((p, i) => (
-              <StaggerItem
-                key={p.title}
-                className={`px-2 py-7 text-center md:px-8 md:py-4 ${i > 0 ? "border-t border-silver/25 md:border-l md:border-t-0" : ""}`}
-              >
-                <h3 className="display text-[2rem] leading-tight">{p.title}</h3>
-                <p className="mx-auto mt-3 max-w-[32ch] text-mist">{p.body}</p>
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </div>
-      </section>
-
       <Reviews tone="pearl" />
-      <CloseUp title={`Book with ${business.OWNER_FIRST_NAME}`} kicker="Ready for your close-up?" showContact={false} />
+      <CloseUp title={`Book with ${business.OWNER_FIRST_NAME}`} showContact={false} />
     </>
   );
 }

@@ -13,12 +13,12 @@ import { CloseUp } from "./Spreads";
 
 /** Section headings that read naturally for each page. */
 const copy: Record<ServiceSlug, { about: string; cta: string }> = {
-  facials: { about: "Skin treatments, chosen for you", cta: "Book a facial or peel" },
-  waxing: { about: "Waxing, done with care", cta: "Book a waxing appointment" },
+  facials: { about: "Facials and peels", cta: "Book a facial or peel" },
+  waxing: { about: "Waxing", cta: "Book a waxing appointment" },
   "brows-and-lashes": { about: "Brows, lashes and makeup", cta: "Book brows, lashes or makeup" },
 };
 
-const acts = ["Act I", "Act II", "Act III"];
+const steps = ["Step 1", "Step 2", "Step 3"];
 
 export function serviceMetadata(slug: ServiceSlug) {
   const s = getService(slug);
@@ -39,6 +39,8 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
     .filter((g) => g.items.length > 0);
   // Tag each treatment only when the page mixes settings; otherwise the opener already says where.
   const mixed = s.offerings.some((o) => o.setting !== s.offerings[0].setting);
+  // Only link to home visits from pages that offer them.
+  const hasHomeVisits = s.offerings.some((o) => o.setting !== "studio");
   const url = business.SITE_URL;
   const schema = [
     {
@@ -103,7 +105,9 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
                   <div className="border border-ink/15 bg-pearl-2 p-2">
                     <ImageSlot slot={s.detail.image} sizes="280px" />
                   </div>
-                  <figcaption className="mt-3 text-[0.95rem] italic text-graphite">{s.detail.caption}</figcaption>
+                  {s.detail.caption ? (
+                    <figcaption className="mt-3 text-[0.95rem] italic text-graphite">{s.detail.caption}</figcaption>
+                  ) : null}
                 </figure>
               </Reveal>
             ) : null}
@@ -147,20 +151,18 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
               </StaggerItem>
             ))}
           </Stagger>
-          <p className="mt-8 max-w-[62ch] text-ink">
-            {fill(s.entitySentence)}{" "}
-            <Link href="/mobile-service" className="deco-link text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
-              How home visits work
-            </Link>
+          <p className="mt-8 flex flex-wrap gap-x-8 gap-y-2">
+            {leftover.length === 0 ? (
+              <Link href="/services" className="deco-link inline-flex min-h-11 items-center text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
+                Full price list
+              </Link>
+            ) : null}
+            {hasHomeVisits ? (
+              <Link href="/mobile-service" className="deco-link inline-flex min-h-11 items-center text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
+                How home visits work
+              </Link>
+            ) : null}
           </p>
-          {leftover.length === 0 ? (
-            <p className="mt-3 text-graphite">
-              <Link href="/services" className="deco-link text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
-                See the full price list
-              </Link>{" "}
-              for every treatment and how to pay.
-            </p>
-          ) : null}
         </div>
       </section>
 
@@ -183,7 +185,7 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
         </section>
       ) : null}
 
-      {/* The appointment, in three acts */}
+      {/* What to expect, in three steps */}
       <section aria-labelledby="expect" className="relative overflow-hidden bg-wine py-20 text-pearl md:py-28">
         <div
           aria-hidden
@@ -194,7 +196,7 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
           <Reveal className="text-center">
             <p className="kicker text-rose-soft">What to expect</p>
             <h2 id="expect" className="display mt-4 text-[clamp(2.2rem,1.5rem+2.6vw,3.8rem)] italic">
-              The appointment, in three acts
+              Your appointment
             </h2>
           </Reveal>
           <Stagger as="ol" className="mt-12 grid md:grid-cols-3">
@@ -204,7 +206,7 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
                 key={e.title}
                 className={`px-2 py-7 text-center md:px-8 md:py-4 ${i > 0 ? "border-t border-silver/25 md:border-l md:border-t-0" : ""}`}
               >
-                <p className="kicker text-silver">{acts[i]}</p>
+                <p className="kicker text-silver">{steps[i]}</p>
                 <h3 className="display mt-3 text-[1.9rem] leading-tight">{e.title}</h3>
                 <p className="mx-auto mt-3 max-w-[30ch] text-mauve">{e.body}</p>
               </StaggerItem>
@@ -270,7 +272,7 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
         </div>
       </section>
 
-      <CloseUp title={copy[s.slug].cta} kicker="Ready for your close-up?" showContact={false} />
+      <CloseUp title={copy[s.slug].cta} showContact={false} />
     </>
   );
 }

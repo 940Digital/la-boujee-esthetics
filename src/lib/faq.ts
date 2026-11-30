@@ -14,7 +14,7 @@ const joinList = (items: string[]) =>
 
 export const hygieneFaq: Faq = {
   q: "Is it hygienic to have a treatment at home?",
-  a: ["Yes. As a licensed esthetician, I'm trained in sanitation and infection control, and those standards come with me to every home visit."],
+  a: ["Yes. As a licensed esthetician, I'm trained in sanitation and infection control, and I follow the same standards at your home as in my studio."],
 };
 
 export const privacyFaq: Faq = {

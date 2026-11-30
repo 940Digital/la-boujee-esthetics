@@ -17,22 +17,22 @@ export const metadata = pageMetadata({
 });
 
 const steps = [
-  { act: "Act I", title: "Book a home visit", body: "Call, text or email with your treatment and a day, and ask for a home visit." },
-  { act: "Act II", title: "Share the details", body: "Your address, plus parking, gate codes, or which room you'd like." },
-  { act: "Act III", title: "I arrive and set up", body: "I bring everything the treatment needs." },
-  { act: "Act IV", title: "Relax, then carry on", body: "I pack everything away when we're done. No drive home." },
+  { act: "Step 1", title: "Book a home visit", body: "Book online, or call, text or email me with your treatment and a day." },
+  { act: "Step 2", title: "Share the details", body: "Your address, plus parking, gate codes, or which room you'd like." },
+  { act: "Step 3", title: "I set up", body: "I bring everything the treatment needs." },
+  { act: "Step 4", title: "I pack up", body: "I clean up and pack everything away when we're done." },
 ];
 
 const trust = [
-  { title: "Licensed and insured", body: "I'm licensed in Texas and trained in sanitation, and that comes with me to every visit." },
-  { title: "One person, every time", body: "It's a solo practice, so I take care of every client myself." },
-  { title: "Your space, your comfort", body: "You choose the room, and you stay comfortable afterward." },
+  { title: "Licensed and insured", body: "I'm licensed in Texas, insured, and trained in sanitation. I follow the same standards at your home as in my studio." },
+  { title: "Just me", body: "It's a solo practice, so I take care of every client myself." },
+  { title: "Your space", body: "You choose the room, and there's no drive home afterward." },
 ];
 
 const ready = [
   "Pick a comfortable room with a little open floor space.",
   "Good light helps, especially for makeup.",
-  "Come as you are. Clean skin is a bonus, not a requirement.",
+  "Clean skin helps, but I can remove makeup at the start.",
 ];
 
 export default function MobileServicePage() {
@@ -69,7 +69,7 @@ export default function MobileServicePage() {
       <Opener
         kicker="At your home"
         title="Mobile Esthetician in Denton County"
-        standfirst="I come to you, with no travel fee. Here's how a home visit works, and where I travel."
+        standfirst="Home visits with no travel fee. Here's how they work, and where I travel."
         crumbs={[{ href: "/mobile-service", name: "Mobile Service" }]}
         photo={images.comeToYou}
       >
@@ -107,13 +107,13 @@ export default function MobileServicePage() {
         </div>
       </section>
 
-      {/* How it works, in four acts. Two columns on tablets, four on desktop, never a stray tile. */}
+      {/* How it works, in four steps. Two columns on tablets, four on desktop, never a stray tile. */}
       <section aria-labelledby="how" className="bg-pearl-2 py-20 text-ink md:py-28">
         <div className="mx-auto max-w-[1240px] px-6 md:px-10">
           <Reveal>
             <p className="kicker text-rose-ink">Step by step</p>
             <h2 id="how" className="display mt-4 text-[clamp(2.2rem,1.5rem+2.6vw,3.8rem)]">
-              A home visit, in four acts
+              How a Home Visit Works
             </h2>
           </Reveal>
           <RuleDraw className="mt-8 bg-ink/25" />
@@ -157,9 +157,9 @@ export default function MobileServicePage() {
         />
         <div className="relative mx-auto max-w-[1240px] px-6 md:px-10">
           <Reveal className="text-center">
-            <p className="kicker text-rose">Letting someone into your home is a big deal</p>
+            <p className="kicker text-rose">At your home</p>
             <h2 id="trust" className="display mt-4 text-[clamp(2.4rem,1.6rem+3vw,4.4rem)] italic">
-              Safe, Professional, Private
+              What to Know
             </h2>
           </Reveal>
           <Stagger className="mt-12 grid md:grid-cols-3">
@@ -215,7 +215,7 @@ export default function MobileServicePage() {
         </div>
       </section>
 
-      <CloseUp title="Bring the appointment home" kicker="Ready for your close-up?" showContact={false} />
+      <CloseUp title="Book a Home Visit" showContact={false} />
     </>
   );
 }

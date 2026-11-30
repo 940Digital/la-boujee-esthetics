@@ -69,14 +69,14 @@ export function HomeOrStudio() {
       id: "home",
       big: "Your Home",
       img: images.comeToYou,
-      body: "No drive, no parking, no waiting room, and no travel fee. Facials, peels, acne treatments, consultations and makeup come to you.",
+      body: "Facials, peels, acne treatments, consultations and makeup can all be done at your home, with no travel fee.",
       link: { href: "/mobile-service", label: "How home visits work" },
     },
     {
       id: "studio",
       big: "or My Studio",
       img: images.studio,
-      body: `${business.LOCATION_NOTE} in ${business.CITY}. Waxing, lash lifts, tinting and brow lamination happen here.`,
+      body: `${business.LOCATION_NOTE} in ${business.CITY}. Waxing, lash lifts, tinting and brow lamination are done here.`,
       link: { href: "/book#studio", label: "Studio address and directions" },
     },
   ];
@@ -141,7 +141,7 @@ function Plate({ s, big = false }: { s: (typeof services)[number]; big?: boolean
         <p className="kicker !text-[0.7rem] !tracking-[0.16em] text-rose-soft md:!text-[0.74rem]">
           {s.offerings.every((o) => o.setting === s.offerings[0].setting)
             ? settingLabel[s.offerings[0].setting]
-            : "Studio, makeup at home"}
+            : s.where}
         </p>
         <h3 className={`display mt-2 text-pearl ${big ? "text-[clamp(2rem,1.4rem+2vw,3.2rem)]" : "text-[1.3rem] leading-tight md:text-[2rem]"}`}>
           {s.navName}
@@ -174,7 +174,7 @@ export function Lookbook() {
           </div>
           {onePage ? null : (
             <Link href="/services" className="kicker deco-link inline-flex min-h-11 items-center text-rose-ink">
-              Every price, on one page
+              See all prices
             </Link>
           )}
         </Reveal>
@@ -197,13 +197,13 @@ export function Lookbook() {
 }
 
 /* ------------------------------------------------------------------ */
-/* In three acts: the appointment as a picture in three acts           */
+/* How it works: booking to aftercare in three steps                  */
 /* ------------------------------------------------------------------ */
 
 const acts = [
-  { act: "Act I", title: "Book", body: "Call, text or email to choose your treatment, a day, and your home or my studio." },
-  { act: "Act II", title: "Relax", body: "Tell me about your skin, then let me take it from there." },
-  { act: "Act III", title: "Glow", body: "Leave looking finished, with simple aftercare to keep it going." },
+  { act: "Step 1", title: "Book", body: "Book online, or call, text or email me. Choose your treatment, a day, and your home or my studio." },
+  { act: "Step 2", title: "Treatment", body: "We talk about your skin and goals first, then get started." },
+  { act: "Step 3", title: "Aftercare", body: "You leave with simple aftercare tips for the next few days." },
 ];
 
 export function Acts() {
@@ -216,12 +216,11 @@ export function Acts() {
       />
       <div className="relative mx-auto max-w-[1240px] px-6 md:px-10">
         <Reveal className="text-center">
-          <p className="kicker text-rose-soft">How it works</p>
-          <h2 id="acts-title" className="display mt-4 text-[clamp(2.4rem,1.6rem+3vw,4.2rem)] italic">
-            In Three Acts
+          <h2 id="acts-title" className="display text-[clamp(2.4rem,1.6rem+3vw,4.2rem)] italic">
+            How It Works
           </h2>
         </Reveal>
-        <Stagger as="li" className="mt-14 grid md:grid-cols-3">
+        <Stagger as="ol" className="mt-14 grid md:grid-cols-3">
           {acts.map((a, i) => (
             <StaggerItem
               as="li"
@@ -306,7 +305,7 @@ export function QandA({
 /* ------------------------------------------------------------------ */
 
 export function CloseUp({
-  title = "Ready for your close-up?",
+  title = "Book Your Appointment",
   kicker = "",
   showContact = true,
 }: {

@@ -40,7 +40,7 @@ export default function ServicesPage() {
       <Opener
         kicker="The menu"
         title={`Services and Prices in ${business.CITY}`}
-        standfirst="Everything I offer, with prices. Each section shows whether it can come to your home or happens in my studio."
+        standfirst="Everything I offer, with prices. Each section shows whether it's available at your home or only at my studio."
         crumbs={[{ href: "/services", name: "Services and Prices" }]}
         photo={images.servicesCover}
       >
@@ -101,7 +101,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <CloseUp title="Ready for your close-up?" showContact={false} />
+      <CloseUp showContact={false} />
     </>
   );
 }

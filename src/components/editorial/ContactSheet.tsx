@@ -46,7 +46,7 @@ export function ContactSheet() {
             </h2>
           </div>
           <p className="max-w-[40ch] text-graphite">
-            Opera gloves, a wide-brim hat, pinned curls and a soft glow. The golden-age glamour behind Lá Boujee.
+            The 1940s and 50s style that inspired Lá Boujee: opera gloves, wide-brim hats and pinned curls.
           </p>
         </Reveal>
 

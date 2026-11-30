@@ -165,9 +165,9 @@ export const priceMenu: PriceGroup[] = [
     service: "facials",
     setting: "both",
     items: [
-      { name: "Skin Care Consultations and Evaluations", price: 0 },
+      { name: "Skin Care Consultation", price: 0 },
       { name: "Essential Facial", price: 75 },
-      { name: "Acne Treatments", price: 75 },
+      { name: "Acne Treatment", price: 75 },
       { name: "Custom Chemical Peel", price: 135 },
       { name: "Custom Chemical Peel (Package of 3)", price: 340 },
     ],
@@ -253,8 +253,6 @@ export type Service = {
   benefit: string;
   /** Plain-language "where" line shown near the top of the page. */
   where: string;
-  /** The natural sentence that names service, area and setting. */
-  entitySentence: string;
   intro: string[];
   offerings: Offering[];
   expect: { title: string; body: string }[];
@@ -263,7 +261,7 @@ export type Service = {
   related: ServiceSlug[];
   image: ImageSlot;
   /** Optional figure shown beside the intro, with a short caption. */
-  detail?: { image: ImageSlot; caption: string };
+  detail?: { image: ImageSlot; caption?: string };
 };
 
 export const services: Service[] = [
@@ -275,41 +273,40 @@ export const services: Service[] = [
     metaTitle: "Facials and Chemical Peels in Denton | Lá Boujee",
     metaDescription:
       "Custom facials, chemical peels, acne treatments and skin consultations from a licensed esthetician in Denton, at your home or in the studio.",
-    benefit: "Built around your skin as it is today, never a one-size routine.",
+    benefit: "Custom facials, chemical peels and acne treatments.",
     where: "At your home or in my Denton studio",
-    entitySentence:
-      "I offer custom facials and chemical peels in Denton, at my studio or at your home anywhere in my service area.",
     intro: [
-      "Every skin treatment starts with your skin, not a script. Cleansing, exfoliation, extractions, masks and massage are chosen for what your skin needs on the day you book.",
+      "I plan each treatment around your skin that day, using cleansing, exfoliation, extractions, masks and massage as needed.",
     ],
     offerings: [
       {
         name: "Custom Facials",
         setting: "both",
-        body: "A facial layered for your skin that day: a deep cleanse, gentle exfoliation, extractions where needed, a mask and time to actually relax.",
+        body: "A deep cleanse, gentle exfoliation, extractions where needed, and a mask.",
         prices: [{ item: "Essential Facial", label: "Essential Facial" }],
       },
       {
         name: "Chemical Peels",
         setting: "both",
-        body: "A carefully applied exfoliating solution lifts away dull surface cells to refresh tone and texture. Book a single peel or a package of three.",
+        body: "An exfoliating treatment that smooths texture and evens tone. Book a single peel or a package of three.",
         prices: [
           { item: "Custom Chemical Peel", label: "Single peel" },
           { item: "Custom Chemical Peel (Package of 3)", label: "Package of 3" },
         ],
       },
       {
-        name: "Acne Treatments",
+        name: "Acne Treatment",
+        listName: "Acne treatments",
         setting: "both",
         body: "Treatments for breakout-prone skin, with deep cleansing, careful extractions and simple home care guidance.",
-        prices: [{ item: "Acne Treatments" }],
+        prices: [{ item: "Acne Treatment" }],
       },
       {
-        name: "Skin Care Consultations and Evaluations",
+        name: "Skin Care Consultation",
         listName: "Skin care consultations",
         setting: "both",
-        body: "Not sure where to start? We look at your skin, your routine and your goals together, and you leave with a plan.",
-        prices: [{ item: "Skin Care Consultations and Evaluations" }],
+        body: "We go over your skin, your routine and your goals, and you leave with a plan.",
+        prices: [{ item: "Skin Care Consultation" }],
       },
       {
         name: "Enhancements",
@@ -327,11 +324,10 @@ export const services: Service[] = [
         height: 1500,
         aspect: "4 / 5",
       },
-      caption: "Products and steps chosen for your skin that day.",
     },
     expect: [
       { title: "A quick skin conversation", body: "Your concerns, your routine, and anything you use that could make skin sensitive." },
-      { title: "The treatment", body: "Layered steps chosen for your skin, with peels applied and watched closely." },
+      { title: "The treatment", body: "Each step suits your skin. Peels are applied and watched closely." },
       { title: "Home care notes", body: "Simple guidance on what to use, and what to skip, for the next few days." },
     ],
     before: [
@@ -340,7 +336,7 @@ export const services: Service[] = [
       "Before a peel, pause retinoids and strong exfoliants for several days, or as advised.",
     ],
     after: [
-      "Skip heavy makeup for the rest of the day so skin can breathe.",
+      "Skip heavy makeup for the rest of the day.",
       "Wear sunscreen daily, and go easy on strong actives for a few days.",
       "After a peel, let any flaking happen on its own. Don't pick or scrub.",
     ],
@@ -361,37 +357,36 @@ export const services: Service[] = [
     metaTitle: "Facial, Underarm and Bikini Waxing in Denton | Lá Boujee",
     metaDescription:
       "Brow shaping, lip or chin, underarm and bikini waxing from a licensed esthetician in her Denton studio inside Burgess Chiropractic Office.",
-    benefit: "Clean, smooth results with a calm, private appointment.",
+    benefit: "Brow, lip, chin, underarm and bikini waxing.",
     where: "Studio only, in Denton",
-    entitySentence: "I offer waxing in my Denton studio, inside Burgess Chiropractic Office.",
     intro: [
-      "Waxing is done in my studio only, not at home visits. Wax removes hair from the root, so skin stays smooth longer than with shaving, and careful, quick work keeps it comfortable.",
+      "All waxing is done at my studio. Wax removes hair from the root, so results last longer than shaving.",
     ],
     offerings: [
       {
         name: "Brow Shaping",
-        listName: "Brow shaping wax",
+        listName: "Brow waxing",
         setting: "studio",
         body: "Clean lines that frame your face without over-thinning.",
         prices: [{ item: "Brow Shaping" }],
       },
       {
         name: "Lip or Chin",
-        listName: "Lip or chin wax",
+        listName: "Lip or chin waxing",
         setting: "studio",
         body: "A quick tidy for the upper lip or chin.",
         prices: [{ item: "Lip or Chin" }],
       },
       {
         name: "Underarms",
-        listName: "Underarm wax",
+        listName: "Underarm waxing",
         setting: "studio",
-        body: "Smooth underarms that stay that way longer than shaving.",
+        body: "Smooth underarms without daily shaving.",
         prices: [{ item: "Underarms" }],
       },
       {
         name: "Bikini",
-        listName: "Bikini wax",
+        listName: "Bikini waxing",
         setting: "studio",
         body: "A clean, tidy bikini line. I offer bikini waxing only.",
         prices: [{ item: "Bikini" }],
@@ -405,7 +400,6 @@ export const services: Service[] = [
         height: 1000,
         aspect: "4 / 5",
       },
-      caption: "A calm, private appointment.",
     },
     expect: [
       { title: "Skin prep", body: "The area is cleansed so wax grips hair, not skin." },
@@ -437,12 +431,10 @@ export const services: Service[] = [
     metaTitle: "Lash Lift, Brow Tint and Makeup in Denton | Lá Boujee",
     metaDescription:
       "Lash lifts, lash and brow tinting and brow lamination in a Denton studio, plus makeup application and lessons at your home or in the studio.",
-    benefit: "Defined brows and lashes that look finished without the mascara.",
-    where: "Brows and lashes in the studio, makeup at home too",
-    entitySentence:
-      "I offer lash lifts, tinting and brow lamination in my Denton studio, and makeup application and lessons at your home or in the studio.",
+    benefit: "Lash lifts, tinting, brow lamination and makeup.",
+    where: "Studio only, except makeup",
     intro: [
-      "Lash and brow treatments are done in my studio only. Makeup application and lessons can happen at your home or in the studio.",
+      "Lash and brow treatments are done at my studio. Makeup application and lessons can be done at your home or my studio.",
     ],
     offerings: [
       {
@@ -454,13 +446,13 @@ export const services: Service[] = [
       {
         name: "Lash Tint",
         setting: "studio",
-        body: "Semi-permanent color that makes fine or light lashes show up. A classic pairing with a lift.",
+        body: "Semi-permanent color that makes fine or light lashes show up. Often booked with a lash lift.",
         prices: [{ item: "Eyelashes" }],
       },
       {
         name: "Brow Tint",
         setting: "studio",
-        body: "Color matched to your hair and skin tone, so brows look defined before any pencil.",
+        body: "Color matched to your hair and skin tone, so brows look fuller and more defined.",
         prices: [{ item: "Brow" }],
       },
       {

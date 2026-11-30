@@ -65,7 +65,7 @@ export default function BookPage() {
         title={`Book Your Appointment in ${business.CITY}`}
         standfirst={
           online
-            ? "Reserve online, or call, text or email me."
+            ? "Book online, or call, text or email me."
             : "Call, text or email me to book. I'll confirm your treatment, day and place."
         }
         crumbs={[{ href: "/book", name: "Book and Contact" }]}
@@ -83,16 +83,16 @@ export default function BookPage() {
           </h2>
 
           <div className="mt-8">
-            <Step act="Act I" title="Get in touch">
+            <Step act="Step 1" title="Get in touch">
               <p className="mt-2 text-graphite">
-                {online ? "Reserve online, or reach me directly." : "Call, text or email. Tell me the treatment you'd like and a day that suits you."}
+                {online ? "Pick a time online, or reach me here." : "Call, text or email. Tell me the treatment you'd like and a day that suits you."}
               </p>
               <div className="mt-5">
                 <ContactMethods stacked />
               </div>
             </Step>
 
-            <Step act="Act II" title="Choose your treatment">
+            <Step act="Step 2" title="Choose your treatment">
               <p className="mt-2 text-graphite">
                 Not sure which?{" "}
                 <Link href="/services" className="text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
@@ -111,10 +111,10 @@ export default function BookPage() {
               </ul>
             </Step>
 
-            <Step act="Act III" title="Your home or my studio">
+            <Step act="Step 3" title="Your home or my studio">
               <p className="mt-2 text-graphite">
-                Ask for a home visit, or come to my studio in {business.CITY}. Some treatments are studio only: see the questions
-                below.
+                Ask for a home visit, or come to my studio in {business.CITY}. Waxing and all lash and brow treatments are
+                done at the studio.
               </p>
             </Step>
           </div>
