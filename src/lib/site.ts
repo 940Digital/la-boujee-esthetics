@@ -87,9 +87,10 @@ export function servicePath(slug: ServiceSlug): string {
   return `/${slug}`;
 }
 
-/** "$75", or "Ask for pricing" for treatments that aren't on the menu yet. */
+/** "$75", "No charge" for free items, or "Ask for pricing" for treatments that aren't on the menu yet. */
 export function formatPrice(item: MenuItem): string {
-  return item.price === null ? "Ask for pricing" : `$${item.price}`;
+  if (item.price === null) return "Ask for pricing";
+  return item.price === 0 ? "No charge" : `$${item.price}`;
 }
 
 export function priceGroupsFor(slug: ServiceSlug) {
@@ -98,7 +99,7 @@ export function priceGroupsFor(slug: ServiceSlug) {
 
 /** "$15-$340", worked out from the menu. */
 export function priceRange(): string {
-  const prices = priceMenu.flatMap((g) => g.items.map((i) => i.price)).filter((p): p is number => p !== null);
+  const prices = priceMenu.flatMap((g) => g.items.map((i) => i.price)).filter((p): p is number => p !== null && p > 0);
   return `$${Math.min(...prices)}-$${Math.max(...prices)}`;
 }
 

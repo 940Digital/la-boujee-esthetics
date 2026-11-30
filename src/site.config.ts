@@ -35,7 +35,7 @@ export type ServiceSetting = "mobile" | "studio" | "both";
 
 export type MenuItem = {
   name: string;
-  /** Price in US dollars. null = not on the menu yet, shown as "Ask for pricing". */
+  /** Price in US dollars. 0 = free, shown as "No charge". null = not on the menu yet, shown as "Ask for pricing". */
   price: number | null;
   note?: string;
 };
@@ -165,7 +165,9 @@ export const priceMenu: PriceGroup[] = [
     service: "facials",
     setting: "both",
     items: [
+      { name: "Skin Care Consultations and Evaluations", price: 0 },
       { name: "Essential Facial", price: 75 },
+      { name: "Acne Treatments", price: 75 },
       { name: "Custom Chemical Peel", price: 135 },
       { name: "Custom Chemical Peel (Package of 3)", price: 340 },
     ],
@@ -178,15 +180,6 @@ export const priceMenu: PriceGroup[] = [
       { name: "Enzymatic Treatment", price: 25 },
       { name: "Neck and Décolleté", price: 40 },
       { name: "Treatment Booster", price: 20 },
-    ],
-  },
-  {
-    title: "Price on Request",
-    service: "facials",
-    setting: "both",
-    items: [
-      { name: "Acne Treatments", price: null },
-      { name: "Skin Care Consultations and Evaluations", price: null },
     ],
   },
   {
@@ -210,22 +203,22 @@ export const priceMenu: PriceGroup[] = [
     ],
   },
   {
-    title: "Lash Lift",
+    title: "Lifts and Lamination",
     service: "brows-and-lashes",
     setting: "studio",
-    items: [{ name: "Lash Lift", price: 65 }],
+    items: [
+      { name: "Lash Lift", price: 65 },
+      { name: "Brow Lamination", price: 70 },
+    ],
   },
   {
-    title: "Price on Request",
-    service: "brows-and-lashes",
-    setting: "studio",
-    items: [{ name: "Brow Lamination", price: null }],
-  },
-  {
-    title: "Makeup Application",
+    title: "Makeup",
     service: "brows-and-lashes",
     setting: "both",
-    items: [{ name: "Makeup Application", price: 55 }],
+    items: [
+      { name: "Makeup Application", price: 55 },
+      { name: "Makeup Lesson", price: 50 },
+    ],
   },
 ];
 
@@ -481,7 +474,10 @@ export const services: Service[] = [
         listName: "Makeup application and lessons",
         setting: "both",
         body: "Makeup done for you, or a lesson so you can recreate the look yourself.",
-        prices: [{ item: "Makeup Application", label: "Makeup application" }],
+        prices: [
+          { item: "Makeup Application", label: "Makeup application" },
+          { item: "Makeup Lesson", label: "Makeup lesson" },
+        ],
       },
     ],
     expect: [
