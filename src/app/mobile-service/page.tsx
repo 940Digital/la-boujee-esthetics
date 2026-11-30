@@ -17,7 +17,7 @@ export const metadata = pageMetadata({
 });
 
 const steps = [
-  { act: "Step 1", title: "Book a home visit", body: "Book online, or call, text or email me with your treatment and a day." },
+  { act: "Step 1", title: "Book a home visit", body: "Book online, or reach me by phone or email." },
   { act: "Step 2", title: "Share the details", body: "Your address, plus parking, gate codes, or which room you'd like." },
   { act: "Step 3", title: "I set up", body: "I bring everything the treatment needs." },
   { act: "Step 4", title: "I pack up", body: "I clean up and pack everything away when we're done." },

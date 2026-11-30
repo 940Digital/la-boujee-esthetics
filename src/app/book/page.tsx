@@ -65,7 +65,7 @@ export default function BookPage() {
         title={`Book Your Appointment in ${business.CITY}`}
         standfirst={
           online
-            ? "Book online, or call, text or email me."
+            ? "Book online, or reach me by phone or email."
             : "Call, text or email me to book. I'll confirm your treatment, day and place."
         }
         crumbs={[{ href: "/book", name: "Book and Contact" }]}

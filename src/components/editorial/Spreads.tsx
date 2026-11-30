@@ -201,7 +201,7 @@ export function Lookbook() {
 /* ------------------------------------------------------------------ */
 
 const acts = [
-  { act: "Step 1", title: "Book", body: "Book online, or call, text or email me. Choose your treatment, a day, and your home or my studio." },
+  { act: "Step 1", title: "Book", body: "Book online, or reach me by phone or email." },
   { act: "Step 2", title: "Treatment", body: "We talk about your skin and goals first, then get started." },
   { act: "Step 3", title: "Aftercare", body: "You leave with simple aftercare tips for the next few days." },
 ];
