@@ -68,8 +68,7 @@ export default function AboutPage() {
               <div className="mt-8 max-w-[62ch] space-y-5 text-graphite">
                 <p>
                   <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a Texas-licensed and insured esthetician. Lá
-                  Boujee Esthetics is a solo practice, so the person you book is the person who takes care of
-                  you, every time.
+                  Boujee Esthetics is a solo practice, so I take care of every client myself.
                 </p>
                 <p>
                   Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}. Or

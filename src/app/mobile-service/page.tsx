@@ -25,7 +25,7 @@ const steps = [
 
 const trust = [
   { title: "Licensed and insured", body: "I'm licensed in Texas and trained in sanitation, and that comes with me to every visit." },
-  { title: "One person, every time", body: "It's a solo practice. The person you book is the person at your door." },
+  { title: "One person, every time", body: "It's a solo practice, so I take care of every client myself." },
   { title: "Your space, your comfort", body: "You choose the room, and you stay comfortable afterward." },
 ];
 

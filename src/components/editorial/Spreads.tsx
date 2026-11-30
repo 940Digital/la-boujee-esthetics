@@ -44,7 +44,7 @@ export function Profile() {
                 your home, and there&apos;s never a travel fee.
               </p>
               <p className="display border-l-2 border-rose py-1 pl-5 text-[clamp(1.6rem,1.2rem+1.4vw,2.5rem)] italic leading-snug text-ink">
-                The person you book is the person who takes care of you.
+                I take care of every client myself.
               </p>
               {onePage ? null : (
                 <Link href="/about" className="kicker deco-link inline-flex min-h-11 items-center text-rose-ink">

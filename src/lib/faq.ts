@@ -19,7 +19,7 @@ export const hygieneFaq: Faq = {
 
 export const privacyFaq: Faq = {
   q: "Who comes to my home?",
-  a: ["Me. It's a solo practice, so the person you book is the person who arrives. It's your space, and you choose the room."],
+  a: ["Me. It's a solo practice, so I take care of every client myself. It's your space, and you choose the room."],
   policy: [policies.PETS_AND_KIDS],
 };
 
