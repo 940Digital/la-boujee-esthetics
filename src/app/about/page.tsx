@@ -71,8 +71,8 @@ export default function AboutPage() {
                   Boujee Esthetics is a solo practice, so I take care of every client myself.
                 </p>
                 <p>
-                  Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}. Or
-                  I&apos;ll bring everything to your home anywhere in Denton County, and there&apos;s never a travel fee.
+                  Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}, or
+                  I&apos;ll bring everything to your home anywhere in Denton County with no travel fee.
                 </p>
                 {bio.map((p) => (
                   <p key={p}>{p}</p>

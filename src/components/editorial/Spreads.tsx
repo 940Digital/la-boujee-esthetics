@@ -40,8 +40,8 @@ export function Profile() {
                 Esthetics is my solo practice.
               </p>
               <p>
-                Come see me at my {business.CITY} studio, {lowerFirst(business.LOCATION_NOTE)}. Or I&apos;ll bring everything to
-                your home, and there&apos;s never a travel fee.
+                Come see me at my {business.CITY} studio, {lowerFirst(business.LOCATION_NOTE)}, or I&apos;ll bring everything to
+                your home with no travel fee.
               </p>
               <p className="display border-l-2 border-rose py-1 pl-5 text-[clamp(1.6rem,1.2rem+1.4vw,2.5rem)] italic leading-snug text-ink">
                 I take care of every client myself.
