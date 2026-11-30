@@ -18,7 +18,7 @@ export const metadata = pageMetadata({
 });
 
 const pillars = [
-  { title: "Licensed and insured", body: "A licensed esthetician in the State of Texas, and insured." },
+  { title: "Licensed and insured", body: "Licensed by the State of Texas and insured, in the studio and at your home." },
   { title: "Personal", body: "It's just me, so every appointment is one-on-one." },
   { title: "Convenient", body: "A studio in Denton, and home visits across the area with no travel fee." },
 ];
@@ -67,13 +67,13 @@ export default function AboutPage() {
             <Reveal delay={0.1}>
               <div className="mt-8 max-w-[62ch] space-y-5 text-graphite">
                 <p>
-                  <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a licensed esthetician in the State of Texas,
-                  and I&apos;m insured. Lá Boujee Esthetics is a solo practice, so the person you book is the person who takes care of
+                  <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a Texas-licensed and insured esthetician. Lá
+                  Boujee Esthetics is a solo practice, so the person you book is the person who takes care of
                   you, every time.
                 </p>
                 <p>
-                  My studio is at {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}. I also travel to
-                  clients&apos; homes across Denton County and nearby, with no travel fee.
+                  Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}. Or
+                  I&apos;ll bring everything to your home anywhere in Denton County, and there&apos;s never a travel fee.
                 </p>
                 {bio.map((p) => (
                   <p key={p}>{p}</p>

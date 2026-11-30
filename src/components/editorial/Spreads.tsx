@@ -36,12 +36,12 @@ export function Profile() {
           <Reveal delay={0.1}>
             <div className="mt-9 max-w-[52ch] space-y-6 text-graphite">
               <p>
-                <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a licensed esthetician in the State of Texas, and
-                insured. Lá Boujee Esthetics is my solo practice.
+                <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a Texas-licensed and insured esthetician. Lá Boujee
+                Esthetics is my solo practice.
               </p>
               <p>
-                My studio is in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}. I also come to your home anywhere in my
-                service area, with no travel fee.
+                Come see me at my {business.CITY} studio, {lowerFirst(business.LOCATION_NOTE)}. Or I&apos;ll bring everything to
+                your home, and there&apos;s never a travel fee.
               </p>
               <p className="display border-l-2 border-rose py-1 pl-5 text-[clamp(1.6rem,1.2rem+1.4vw,2.5rem)] italic leading-snug text-ink">
                 The person you book is the person who takes care of you.

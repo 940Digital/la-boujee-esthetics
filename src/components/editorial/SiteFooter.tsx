@@ -77,7 +77,7 @@ export function SiteFooter() {
           </ul>
         </nav>
         <p className="mt-4 text-[0.9rem] text-mist">
-          &copy; {business.name}. {business.credential} in the State of Texas, {business.CITY}, {business.STATE}.
+          &copy; {business.name}. {business.credential}, {business.CITY}, {business.STATE}.
         </p>
       </div>
     </footer>
