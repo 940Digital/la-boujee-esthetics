@@ -124,6 +124,7 @@ export default function BookPage() {
               <div className="bw grain border border-ink/15 bg-pearl-2 p-2">
                 <ImageSlot slot={images.bookBody} sizes="320px" />
               </div>
+              {online ? <BookButton className="mt-4 w-full justify-center" /> : null}
             </div>
           </Fade>
         </div>
