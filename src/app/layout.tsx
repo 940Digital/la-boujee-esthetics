@@ -8,6 +8,7 @@ import { bookingHref, isPlaceholder, priceRange } from "@/lib/site";
 import { SiteHeader } from "@/components/editorial/SiteHeader";
 import { SiteFooter } from "@/components/editorial/SiteFooter";
 import { MobileBookBar } from "@/components/MobileBookBar";
+import { Analytics } from "@/components/Analytics";
 
 /* Bodoni: the high-contrast Didone of 1940s and 50s fashion magazines. */
 const bodoni = Bodoni_Moda({
@@ -114,6 +115,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <SiteFooter />
           <MobileBookBar />
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
