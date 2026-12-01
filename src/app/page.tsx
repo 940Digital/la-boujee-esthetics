@@ -8,7 +8,7 @@ import { showGallery } from "@/site.config";
 export const metadata = pageMetadata({
   title: "Esthetician in Denton, TX | Lá Boujee Esthetics",
   description:
-    "Licensed esthetician in Denton, TX. Facials, peels, waxing, lash lifts and makeup in a Denton studio or at your home across Denton County, no travel fee.",
+    "Licensed and insured esthetician in Denton, TX. Facials, peels, waxing, lash lifts and makeup in a Denton studio or at your home in 15 nearby towns, no travel fee.",
   path: "/",
 });
 

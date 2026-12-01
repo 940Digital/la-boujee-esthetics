@@ -85,7 +85,7 @@ export function Cover() {
           </motion.div>
 
           <motion.p className="kicker text-rose" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={t(0.45)}>
-            Licensed Texas Esthetician
+            Licensed and Insured Texas Esthetician
           </motion.p>
           <motion.h1
             id="cover-title"

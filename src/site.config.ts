@@ -79,7 +79,7 @@ export const showGallery = true;
 export const business = {
   name: "Lá Boujee Esthetics",
   shortName: "Lá Boujee",
-  credential: "Licensed Esthetician",
+  credential: "Licensed and Insured Esthetician",
 
   OWNER_NAME: "Laurel Porter",
   /** Owner's first name, used in friendly copy ("Book with ..."). */
@@ -270,7 +270,7 @@ export const services: Service[] = [
     h1: "Facials and Chemical Peels in Denton",
     metaTitle: "Facials and Chemical Peels in Denton | Lá Boujee",
     metaDescription:
-      "Custom facials, chemical peels, acne treatments and skin consultations from a licensed esthetician in Denton, at your home or in the studio.",
+      "Custom facials, chemical peels, acne treatments and skin consultations from a licensed and insured esthetician in Denton, at your home or in the studio.",
     benefit: "Custom facials, chemical peels and acne treatments.",
     where: "At your home or in my Denton studio",
     intro: [
@@ -344,7 +344,7 @@ export const services: Service[] = [
     h1: "Facial, Underarm and Bikini Waxing in Denton",
     metaTitle: "Facial, Underarm and Bikini Waxing in Denton | Lá Boujee",
     metaDescription:
-      "Brow shaping, lip or chin, underarm and bikini waxing from a licensed esthetician in her Denton studio inside Burgess Chiropractic Office.",
+      "Brow shaping, lip or chin, underarm and bikini waxing from a licensed and insured esthetician in her Denton studio inside Burgess Chiropractic Office.",
     benefit: "Brow, lip, chin, underarm and bikini waxing.",
     where: "Studio only, in Denton",
     intro: [

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     default: `Esthetician in ${business.CITY}, ${business.STATE} | ${business.name}`,
     template: "%s",
   },
-  description: `${business.name}: a licensed esthetician in ${business.CITY}, TX, with a studio and home visits across Denton County.`,
+  description: `${business.name}: a licensed and insured esthetician in ${business.CITY}, TX, with a studio and home visits in ${business.SERVICE_AREA.length} nearby towns.`,
   applicationName: business.name,
   openGraph: {
     type: "website",
@@ -60,7 +60,7 @@ function businessSchema() {
     name: business.name,
     url,
     image: `${url}/og.png`,
-    description: `Licensed esthetician in ${business.CITY}, TX offering facials, chemical peels, waxing, lash lifts, tinting and makeup, in the studio or at clients' homes.`,
+    description: `Licensed and insured esthetician in ${business.CITY}, TX offering facials, chemical peels, waxing, lash lifts, tinting and makeup, in the studio or at clients' homes.`,
     telephone: `+1-${digits.slice(0, 3)}-${digits.slice(3, 6)}-${digits.slice(6)}`,
     email: business.EMAIL,
     address: {

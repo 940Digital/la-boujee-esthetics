@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About Laurel Porter, Denton Esthetician | Lá Boujee",
   description:
-    "Meet Laurel Porter, a licensed and insured Texas esthetician with a studio in Denton and home visits across Denton County. A solo practice.",
+    "Meet Laurel Porter, a licensed and insured Texas esthetician with a studio in Denton and home visits in 15 nearby towns. A solo practice.",
   path: "/about",
 });
 
@@ -34,7 +34,7 @@ export default function AboutPage() {
       <Opener
         photo={images.aboutCover}
         kicker="The profile"
-        title={`Meet ${business.OWNER_NAME}, Licensed Esthetician in ${business.CITY}`}
+        title={`Meet ${business.OWNER_NAME}, Licensed and Insured Esthetician in ${business.CITY}`}
         crumbs={[{ href: "/about", name: "About" }]}
       >
         <BookButton />
@@ -66,7 +66,8 @@ export default function AboutPage() {
                 </p>
                 <p>
                   Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}, or
-                  I&apos;ll bring everything to your home anywhere in Denton County with no travel fee.
+                  I&apos;ll bring everything to your home in {business.SERVICE_AREA.slice(0, -1).join(", ")} or{" "}
+                  {business.SERVICE_AREA[business.SERVICE_AREA.length - 1]}, with no travel fee.
                 </p>
                 {bio.map((p) => (
                   <p key={p}>{p}</p>
