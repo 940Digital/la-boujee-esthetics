@@ -124,9 +124,21 @@ export function SiteHeader() {
             <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-6 px-5 md:px-10">
               <Wordmark size="sm" />
               <div className="flex items-center gap-3">
-                {pageCtaVisible || onBookingPage ? null : (
-                  <BookButton chrome className="!hidden !min-h-11 !px-5 !py-2 !text-[0.7rem] md:!inline-flex" />
-                )}
+                {/* Eases in and out as the page's own button leaves and returns. initial={false}: it rides in with the bar, no second animation. */}
+                <AnimatePresence initial={false}>
+                  {pageCtaVisible || onBookingPage ? null : (
+                    <motion.div
+                      key="header-cta"
+                      initial={{ opacity: 0, x: 10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      exit={{ opacity: 0, x: 10 }}
+                      transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+                      className="hidden md:block"
+                    >
+                      <BookButton chrome className="!min-h-11 !px-5 !py-2 !text-[0.7rem]" />
+                    </motion.div>
+                  )}
+                </AnimatePresence>
                 <MenuButton open={open} onClick={() => setOpen(true)} />
               </div>
             </div>
