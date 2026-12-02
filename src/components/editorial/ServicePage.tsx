@@ -166,6 +166,37 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
         </div>
       </section>
 
+      {/* A real client's before and after, always shown as one pair */}
+      {s.beforeAfter ? (
+        <section aria-labelledby="before-after" className="bg-pearl-2 py-20 text-ink md:py-28">
+          <div className="mx-auto max-w-[1240px] px-6 md:px-10">
+            <Reveal>
+              <h2 id="before-after" className="display text-[clamp(2.2rem,1.5rem+2.6vw,3.8rem)]">
+                Before and after
+              </h2>
+              <RuleDraw className="mt-6 w-24 bg-rose" />
+            </Reveal>
+            <Reveal delay={0.1}>
+              <figure className="mt-10">
+                <div className="grid gap-8 md:grid-cols-2 md:gap-6">
+                  {(["before", "after"] as const).map((k) => (
+                    <div key={k}>
+                      <div className="border border-ink/15 bg-pearl p-2">
+                        <ImageSlot slot={s.beforeAfter![k]} sizes="(min-width: 1240px) 580px, (min-width: 768px) 46vw, 100vw" />
+                      </div>
+                      <p aria-hidden className="kicker mt-3 text-ink">
+                        {k === "before" ? "Before" : "After"}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+                <figcaption className="mt-6 text-[0.95rem] italic text-graphite">{s.beforeAfter.caption}</figcaption>
+              </figure>
+            </Reveal>
+          </div>
+        </section>
+      ) : null}
+
       {/* Prices not already shown with a treatment, straight from priceMenu */}
       {leftover.length ? (
         <section aria-labelledby="prices-title" className="bg-pearl-2 py-20 text-ink md:py-28">

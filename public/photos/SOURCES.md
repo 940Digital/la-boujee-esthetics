@@ -29,3 +29,4 @@ Each inner page has one hero and one body photo. Body photos: chemical-peel-skin
 
 - owner-laurel-porter.jpg: Laurel's own headshot, sent by Owen 2026-11-18 (IMG_4605), cropped 4:5, B&W.
 - brows-mapping-diagram.jpg: photo of a brow mapping page, sent by Owen 2026-11-18, cropped 4:5, B&W.
+- brow-lash-tint-before.jpg + brow-lash-tint-after.jpg: a real client's lash and brow result, sent by Owen 2026-12-02. A MATCHED PAIR: both levelled, scaled and cropped so the pupils line up (2:1, B&W). Shown only together, via `beforeAfter` on the Brows and Lashes service. Never use either one alone.

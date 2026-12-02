@@ -260,6 +260,11 @@ export type Service = {
   image: ImageSlot;
   /** Optional figure shown beside the intro, with a short caption. */
   detail?: { image: ImageSlot; caption?: string };
+  /**
+   * A real client's before and after. Always a matched pair: the two photos
+   * are cropped to line up eye for eye and must never be shown on their own.
+   */
+  beforeAfter?: { before: ImageSlot; after: ImageSlot; caption: string };
 };
 
 export const services: Service[] = [
@@ -474,6 +479,23 @@ export const services: Service[] = [
         aspect: "4 / 5",
       },
       caption: "Brow mapping: where a brow starts, arches and ends, measured from your own features.",
+    },
+    beforeAfter: {
+      before: {
+        src: "/photos/brow-lash-tint-before.jpg",
+        alt: "Before: a client's eyes with pale, straight lashes and light brows",
+        width: 1540,
+        height: 770,
+        aspect: "2 / 1",
+      },
+      after: {
+        src: "/photos/brow-lash-tint-after.jpg",
+        alt: "After: the same client's eyes with dark, lifted lashes and darker, defined brows",
+        width: 1540,
+        height: 770,
+        aspect: "2 / 1",
+      },
+      caption: "The same client before and after a lash and brow appointment.",
     },
   },
 ];
