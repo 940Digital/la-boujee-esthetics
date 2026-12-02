@@ -5,6 +5,7 @@ import type { MenuItem } from "@/site.config";
 import { pageMetadata } from "@/lib/seo";
 import { BookButton } from "../BookButton";
 import { ImageSlot } from "../ImageSlot";
+import { BeforeAfterSlider } from "../BeforeAfterSlider";
 import { PriceGroups, SettingTag } from "../PriceList";
 import { JsonLd } from "../JsonLd";
 import { Fade, Reveal, RuleDraw, Stagger, StaggerItem } from "../motion";
@@ -177,20 +178,15 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
               <RuleDraw className="mt-6 w-24 bg-rose" />
             </Reveal>
             <Reveal delay={0.1}>
-              <figure className="mt-10">
-                <div className="grid gap-8 md:grid-cols-2 md:gap-6">
-                  {(["before", "after"] as const).map((k) => (
-                    <div key={k}>
-                      <div className="border border-ink/15 bg-pearl p-2">
-                        <ImageSlot slot={s.beforeAfter![k]} sizes="(min-width: 1240px) 580px, (min-width: 768px) 46vw, 100vw" />
-                      </div>
-                      <p aria-hidden className="kicker mt-3 text-ink">
-                        {k === "before" ? "Before" : "After"}
-                      </p>
-                    </div>
-                  ))}
+              <figure className="mt-10 max-w-[1000px]">
+                <div className="border border-ink/15 bg-pearl p-2">
+                  <BeforeAfterSlider
+                    aspect={s.beforeAfter.after.aspect}
+                    before={<ImageSlot slot={s.beforeAfter.before} sizes="(min-width: 1080px) 1000px, 100vw" />}
+                    after={<ImageSlot slot={s.beforeAfter.after} sizes="(min-width: 1080px) 1000px, 100vw" />}
+                  />
                 </div>
-                <figcaption className="mt-6 text-[0.95rem] italic text-graphite">{s.beforeAfter.caption}</figcaption>
+                <figcaption className="mt-4 text-[0.95rem] italic text-graphite">{s.beforeAfter.caption}</figcaption>
               </figure>
             </Reveal>
           </div>
