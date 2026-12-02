@@ -33,9 +33,13 @@ export function BeforeAfterSlider({
     <div
       ref={box}
       className="group relative cursor-ew-resize touch-pan-y select-none overflow-hidden"
-      style={{ aspectRatio: aspect }}
+      // Images never take the pointer: no native image drag, no long-press save menu.
+      style={{ aspectRatio: aspect, WebkitTouchCallout: "none", WebkitUserSelect: "none" }}
+      onDragStart={(e) => e.preventDefault()}
+      onContextMenu={(e) => e.preventDefault()}
       onPointerDown={(e) => {
         if (e.button !== 0) return;
+        e.preventDefault();
         held.current = true;
         try {
           e.currentTarget.setPointerCapture(e.pointerId);
@@ -58,8 +62,10 @@ export function BeforeAfterSlider({
         setDragging(false);
       }}
     >
-      <div className="absolute inset-0">{after}</div>
-      <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
+      <div className="pointer-events-none absolute inset-0 [&_img]:[-webkit-user-drag:none]">{after}</div>
+      <div
+        className="pointer-events-none absolute inset-0 [&_img]:[-webkit-user-drag:none]"
+        style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
         {before}
       </div>
 
