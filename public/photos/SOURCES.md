@@ -27,8 +27,8 @@ Each inner page has one hero and one body photo. Body photos: hand-reaching-for-
 
 - laurel-porter-esthetician-denton-tx.jpg: Laurel's own headshot, sent by Owen 2026-11-18 (IMG_4605), cropped 4:5, B&W.
 - brow-mapping-diagram.jpg: photo of a brow mapping page, sent by Owen 2026-11-18, cropped 4:5, B&W.
-- lash-and-brow-tint-denton-tx-before.jpg + lash-and-brow-tint-denton-tx-after.jpg: a real client's lash and brow result, sent by Owen 2026-12-02. A MATCHED PAIR: both levelled, scaled and cropped so the pupils line up (2:1, B&W). Shown only together, via `beforeAfter` on the Brows and Lashes service. Never use either one alone.
+- lash-and-brow-tint-denton-tx-before.jpg + lash-and-brow-tint-denton-tx-after.jpg: a real client's lash and brow result, sent by Owen 2026-12-02. A MATCHED PAIR, in FULL COLOR (color originals re-sent 2026-12-07): both levelled, scaled to the same eye spacing and cropped 2:1 with the eyes centered, so the pupils line up exactly. Shown only together, via `beforeAfter` on the Brows and Lashes service. Never use either one alone.
 
 Removed 2026-12-07 (client request): come-to-you-vanity.jpg (old vanity photo, replaced by the suitcases until new photos arrive) and makeup-brushes.jpg (she does very little makeup; do not replace with makeup imagery).
 
-Before and after photos must show in FULL COLOR (client request 2026-12-07). prepare-photos.mjs leaves any file ending in -before or -after untouched. The current pair only exists as black and white crops: drop in color versions under the same names to fix.
+Before and after photos must show in FULL COLOR (client request 2026-12-07). prepare-photos.mjs leaves any file ending in -before or -after untouched.
