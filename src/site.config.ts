@@ -491,19 +491,19 @@ export const services: Service[] = [
     beforeAfter: {
       before: {
         src: "/photos/lash-and-brow-tint-denton-tx-before.jpg",
-        alt: "Before a lash and brow appointment in Denton, TX: a client's eyes with pale, straight lashes and light brows",
+        alt: "Before brow shaping and tint and a lash lift and tint in Denton, TX: a client's eyes with pale, straight lashes and light brows",
         width: 1540,
         height: 770,
         aspect: "2 / 1",
       },
       after: {
         src: "/photos/lash-and-brow-tint-denton-tx-after.jpg",
-        alt: "After a lash and brow appointment in Denton, TX: the same client's eyes with dark, lifted lashes and darker, defined brows",
+        alt: "After brow shaping and tint and a lash lift and tint in Denton, TX: the same client's eyes with dark, lifted lashes and shaped, darker brows",
         width: 1540,
         height: 770,
         aspect: "2 / 1",
       },
-      caption: "The same client before and after a lash and brow appointment.",
+      caption: "The same client before and after brow shaping and tint, and a lash lift and tint.",
     },
   },
 ];
