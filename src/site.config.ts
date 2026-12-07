@@ -503,7 +503,7 @@ export const services: Service[] = [
         height: 770,
         aspect: "2 / 1",
       },
-      caption: "The same client before and after brow shaping and tint, and a lash lift and tint.",
+      caption: "Brow shaping and tint, with a lash lift and tint.",
     },
   },
 ];
