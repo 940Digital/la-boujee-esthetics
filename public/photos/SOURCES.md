@@ -29,5 +29,5 @@ Before and after photos must show in FULL COLOR (client request 2026-12-07). pre
 
 ## Added 2026-12-07 (sent by Laurel via Owen)
 
-- old-hollywood-film-strips-palace.jpg and old-hollywood-film-strips-roxy.jpg: ChatGPT-made film-strip collages, B&W. Inspiration only, never presented as her work or clients. Replaced the five stock gallery frames.
+- old-hollywood-film-strips-palace.jpg and old-hollywood-film-strips-roxy.jpg: ChatGPT-made film-strip collages, B&W. Inspiration only, never presented as her work or clients. The homepage "Old Hollywood Look" section was removed (Owen, 2026-12-07); the palace one now sits on About and the roxy one on Book and Contact.
 - vintage-dressing-room-vanity.jpg: home visits photo, replaced the suitcases. The original showed a "Bette Davis" name sign and writing on the door; both were removed (crop and retouch). Source and rights of the photo are unconfirmed.

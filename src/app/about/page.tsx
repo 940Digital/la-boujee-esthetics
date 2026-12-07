@@ -4,7 +4,7 @@ import { BookButton } from "@/components/BookButton";
 import { ImageSlot } from "@/components/ImageSlot";
 import { JsonLd } from "@/components/JsonLd";
 import { Reviews } from "@/components/Reviews";
-import { Curtain, Reveal, RuleDraw } from "@/components/motion";
+import { Curtain, Fade, Reveal, RuleDraw } from "@/components/motion";
 import { Opener } from "@/components/editorial/Opener";
 import { CloseUp } from "@/components/editorial/Spreads";
 import { lowerFirst, portraitIsPlaceholder, shown } from "@/lib/site";
@@ -95,6 +95,12 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <div className="bg-ink px-6 py-14 md:py-20">
+        <Fade className="mx-auto max-w-[1040px]">
+          <ImageSlot slot={images.aboutFilm} sizes="(min-width: 1088px) 1040px, 92vw" />
+        </Fade>
+      </div>
 
       <Reviews tone="pearl" />
       <CloseUp title={`Book with ${business.OWNER_FIRST_NAME}`} showContact={false} />

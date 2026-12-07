@@ -1,9 +1,7 @@
 import { Cover } from "@/components/editorial/Cover";
 import { Acts, CloseUp, Lookbook, HomeOrStudio, Profile, QandA } from "@/components/editorial/Spreads";
-import { ContactSheet } from "@/components/editorial/ContactSheet";
 import { homeFaqs } from "@/lib/faq";
 import { pageMetadata } from "@/lib/seo";
-import { showGallery } from "@/site.config";
 
 export const metadata = pageMetadata({
   title: "Facials, Waxing and Lash Lifts in Denton, TX | Lá Boujee",
@@ -14,7 +12,7 @@ export const metadata = pageMetadata({
 
 /*
   Homepage, laid out like a 1940s and 50s Hollywood fashion magazine:
-  cover, profile, spreads, a lookbook, a contact sheet and an interview-style Q&A.
+  cover, profile, spreads, a lookbook and an interview-style Q&A.
 */
 export default function HomePage() {
   return (
@@ -24,8 +22,7 @@ export default function HomePage() {
       <HomeOrStudio />
       <Lookbook />
       <Acts />
-      {showGallery ? <ContactSheet /> : null}
-      <QandA faqs={homeFaqs} />
+      <QandA faqs={homeFaqs} tone="light" />
       <CloseUp />
     </>
   );

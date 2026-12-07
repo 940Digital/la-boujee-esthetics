@@ -69,8 +69,6 @@ export const linkServicePages = true;
 /** false = the full multi-page site. true would collapse every link to homepage sections. */
 export const onePage = false;
 
-/** The "Old Hollywood Look" contact sheet on the homepage, labelled as inspiration. */
-export const showGallery = true;
 
 /* ------------------------------------------------------------------ */
 /* Business details                                                    */
@@ -576,24 +574,23 @@ export const images = {
     height: 1000,
     aspect: "3 / 2",
   },
-  /** "The Old Hollywood Look" on the homepage: two film-strip collages sent by Laurel. */
-  gallery: [
-    {
-      src: "/photos/old-hollywood-film-strips-palace.jpg",
-      alt: "Black and white film-strip collage of 1940s and 50s glamour portraits, with a theater marquee, a perfume tray and a dressing room",
-      width: 1536,
-      height: 1024,
-      aspect: "3 / 2",
-    },
-    {
-      src: "/photos/old-hollywood-film-strips-roxy.jpg",
-      alt: "Black and white film-strip collage of vintage waves and red-carpet poses, with a theater marquee, flowers and a lit vanity mirror",
-      width: 1402,
-      height: 1122,
-      aspect: "5 / 4",
-    },
-  ],
-} satisfies Record<string, ImageSlot | ImageSlot[]>;
+  /** Film-strip collage on the About page (sent by Laurel). */
+  aboutFilm: {
+    src: "/photos/old-hollywood-film-strips-palace.jpg",
+    alt: "Black and white film-strip collage of 1940s and 50s glamour portraits, with a theater marquee, a perfume tray and a dressing room",
+    width: 1536,
+    height: 1024,
+    aspect: "3 / 2",
+  },
+  /** Film-strip collage on the Book and Contact page (sent by Laurel). */
+  bookFilm: {
+    src: "/photos/old-hollywood-film-strips-roxy.jpg",
+    alt: "Black and white film-strip collage of vintage waves and red-carpet poses, with a theater marquee, flowers and a lit vanity mirror",
+    width: 1402,
+    height: 1122,
+    aspect: "5 / 4",
+  },
+} satisfies Record<string, ImageSlot>;
 
 /* ------------------------------------------------------------------ */
 /* Reviews (hidden until showReviews is true)                          */

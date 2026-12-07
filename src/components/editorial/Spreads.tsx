@@ -255,12 +255,16 @@ export function QandA({
   title = "Questions & Answers",
   kicker = "Good to know",
   id = "questions",
+  tone = "dark",
 }: {
   faqs: Faq[];
   title?: string;
   kicker?: string;
   id?: string;
+  /** Pick whichever keeps the page alternating between light and dark sections. */
+  tone?: "dark" | "light";
 }) {
+  const light = tone === "light";
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -271,31 +275,31 @@ export function QandA({
     })),
   };
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className="bg-ink py-20 text-pearl md:py-28">
+    <section id={id} aria-labelledby={`${id}-title`} className={`py-20 md:py-28 ${light ? "bg-pearl-2 text-ink" : "bg-ink text-pearl"}`}>
       <JsonLd data={schema} />
       <div className="mx-auto max-w-[1240px] px-6 md:px-10">
         <Reveal className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
           <div>
-            <p className="kicker text-rose">{kicker}</p>
+            <p className={`kicker ${light ? "text-rose-ink" : "text-rose"}`}>{kicker}</p>
             <h2 id={`${id}-title`} className="display mt-4 text-[clamp(2.6rem,1.6rem+3.6vw,5rem)]">
               {title}
             </h2>
           </div>
         </Reveal>
-        <RuleDraw className="mt-10 bg-silver/40" />
+        <RuleDraw className={`mt-10 ${light ? "bg-ink/25" : "bg-silver/40"}`} />
         <div className="mt-10 gap-14 md:columns-2">
           {faqs.map((f, i) => (
             <Reveal key={f.q} delay={(i % 2) * 0.08} className="mb-10 break-inside-avoid">
               <h3 className="display text-[1.45rem] leading-snug">
-                <span aria-hidden className="mr-2 italic text-rose">Q.</span>
+                <span aria-hidden className={`mr-2 italic ${light ? "text-rose-ink" : "text-rose"}`}>Q.</span>
                 {f.q}
               </h3>
-              <div className="mt-3 space-y-2 border-l border-silver/30 pl-5 text-mist">
+              <div className={`mt-3 space-y-2 border-l pl-5 ${light ? "border-ink/20 text-graphite" : "border-silver/30 text-mist"}`}>
                 {f.a.map((p) => (
                   <p key={p}>{p}</p>
                 ))}
                 {f.policy?.filter((p) => !isPlaceholder(p)).map((p) => (
-                  <p key={p} className="text-pearl/75">
+                  <p key={p} className={light ? "text-graphite" : "text-pearl/75"}>
                     {p}
                   </p>
                 ))}

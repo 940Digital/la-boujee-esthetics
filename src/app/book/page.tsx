@@ -194,6 +194,12 @@ export default function BookPage() {
         </div>
       </section>
 
+      <div className="bg-ink px-6 pt-14 md:pt-20">
+        <Fade className="mx-auto max-w-[860px]">
+          <ImageSlot slot={images.bookFilm} sizes="(min-width: 908px) 860px, 92vw" />
+        </Fade>
+      </div>
+
       <QandA faqs={bookFaqs} title="Before you book" kicker="Questions and answers" id="book-qa" />
     </>
   );
