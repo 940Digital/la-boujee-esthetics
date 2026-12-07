@@ -21,11 +21,10 @@ export function SiteFooter() {
           </div>
           <div>
             <h2 className={col}>Studio</h2>
-            <p className="mt-4 text-pearl/85">
-              {business.LOCATION_NOTE}
-              <br />
-              {fullAddress()}
-            </p>
+            <address className="mt-4 not-italic">
+              <span className="block text-pearl/85">{fullAddress()}</span>
+              <span className="mt-0.5 block text-[0.9rem] text-mist">{business.STUDIO_BUILDING}</span>
+            </address>
             {directions ? (
               <a href={directions} rel="noopener" className="kicker deco-link mt-1 inline-flex min-h-11 items-center text-rose-soft">
                 Get directions
@@ -35,7 +34,7 @@ export function SiteFooter() {
           <div>
             <h2 className={col}>Home visits</h2>
             <p className="mt-4 text-pearl/85">
-              {business.SERVICE_AREA.length} towns across Denton County and nearby. No travel fee.
+              Contact me for travel arrangements. No travel fee.
             </p>
             <h2 className={`${col} mt-6`}>Available</h2>
             <p className="mt-4 text-pearl/85">{availability()}</p>

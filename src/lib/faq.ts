@@ -9,9 +9,6 @@ export type Faq = {
   policy?: string[];
 };
 
-const joinList = (items: string[]) =>
-  items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
-
 export const hygieneFaq: Faq = {
   q: "Is it hygienic to have a treatment at home?",
   a: ["Yes. As a licensed esthetician, I'm trained in sanitation and infection control, and I follow the same standards at your home as in my studio."],
@@ -33,11 +30,7 @@ export const whichAtHomeFaq: Faq = {
 
 export const travelFaq: Faq = {
   q: "Is there a travel fee for home visits?",
-  a: [
-    `No. I travel to ${business.SERVICE_AREA.length} towns, including ${joinList(
-      business.SERVICE_AREA.filter((t) => ["Denton", "Corinth", "Lewisville", "Flower Mound"].includes(t)),
-    )}.`,
-  ],
+  a: ["No, there's no travel fee. Contact me for travel arrangements."],
 };
 
 export const studioFaq: Faq = {

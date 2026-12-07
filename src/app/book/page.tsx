@@ -13,9 +13,9 @@ import { bookFaqs } from "@/lib/faq";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Book an Esthetician in Denton, TX | Lá Boujee",
+  title: "Book a Facial, Wax or Lash Lift in Denton, TX | Lá Boujee",
   description:
-    "Book a facial, peel, wax, lash lift or makeup with Lá Boujee Esthetics. Call, text or email. Studio at 1100 Dallas Dr, Denton, or a home visit.",
+    "Book a facial, peel, wax, lash lift or makeup appointment in Denton, TX. Book online, call, text or email. Studio at 1100 Dallas Dr, or a home visit.",
   path: "/book",
 });
 
@@ -62,7 +62,7 @@ export default function BookPage() {
       />
       <Opener
         kicker="Book and contact"
-        title={`Book Your Appointment in ${business.CITY}`}
+        title="Book Your Appointment"
         standfirst={
           online
             ? "Book online, or reach me by phone or email."
@@ -83,7 +83,7 @@ export default function BookPage() {
           </h2>
 
           <div className="mt-8">
-            <Step act="Step 1" title="Get in touch">
+            <Step act="Scene 1" title="Get in touch">
               <p className="mt-2 text-graphite">
                 {online ? "Pick a time online, or reach me here." : "Call, text or email. Tell me the treatment you'd like and a day that suits you."}
               </p>
@@ -92,7 +92,7 @@ export default function BookPage() {
               </div>
             </Step>
 
-            <Step act="Step 2" title="Choose your treatment">
+            <Step act="Scene 2" title="Choose your treatment">
               <p className="mt-2 text-graphite">
                 Not sure which?{" "}
                 <Link href="/services" className="text-rose-ink underline decoration-rose-ink/40 underline-offset-4">
@@ -111,7 +111,7 @@ export default function BookPage() {
               </ul>
             </Step>
 
-            <Step act="Step 3" title="Your home or my studio">
+            <Step act="Scene 3" title="Your home or my studio">
               <p className="mt-2 text-graphite">
                 Ask for a home visit, or come to my studio in {business.CITY}. Waxing and all lash and brow treatments are
                 done at the studio.
@@ -140,8 +140,10 @@ export default function BookPage() {
             <Reveal>
               <div id="studio" className={`${box} scroll-mt-24`}>
                 <h3 className="kicker text-rose-ink">The studio</h3>
-                <p className="mt-3 text-ink">{business.LOCATION_NOTE}</p>
-                <p className="text-ink">{fullAddress()}</p>
+                <address className="mt-3 not-italic">
+                  <span className="block text-ink">{fullAddress()}</span>
+                  <span className="mt-0.5 block text-[0.92rem] text-graphite">{business.STUDIO_BUILDING}</span>
+                </address>
                 {directions ? (
                   <a href={directions} rel="noopener" className="kicker deco-link mt-2 inline-flex min-h-11 items-center text-rose-ink">
                     Get directions
@@ -158,12 +160,9 @@ export default function BookPage() {
             <Reveal>
               <div className={box}>
                 <h3 className="kicker text-rose-ink">Home visits</h3>
-                <p className="mt-3 text-ink">
-                  {business.SERVICE_AREA.length} towns across Denton County and nearby, including{" "}
-                  {business.SERVICE_AREA.slice(0, 4).join(", ")} and more.
-                </p>
+                <p className="mt-3 text-ink">Contact me for travel arrangements. No travel fee.</p>
                 <Link href="/mobile-service" className="kicker deco-link mt-2 inline-flex min-h-11 items-center text-rose-ink">
-                  See every town
+                  How home visits work
                 </Link>
               </div>
             </Reveal>

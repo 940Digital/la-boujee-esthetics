@@ -6,9 +6,9 @@ import { pageMetadata } from "@/lib/seo";
 import { showGallery } from "@/site.config";
 
 export const metadata = pageMetadata({
-  title: "Esthetician in Denton, TX | Lá Boujee Esthetics",
+  title: "Facials, Waxing and Lash Lifts in Denton, TX | Lá Boujee",
   description:
-    "Licensed and insured esthetician in Denton, TX. Facials, peels, waxing, lash lifts and makeup in a Denton studio or at your home in 15 nearby towns, no travel fee.",
+    "Licensed and insured esthetician in Denton, TX. Facials, peels, waxing, lash lifts and makeup in the studio on Dallas Dr or at your home, with no travel fee.",
   path: "/",
 });
 

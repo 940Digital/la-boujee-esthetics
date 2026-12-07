@@ -69,6 +69,7 @@ export function HomeOrStudio() {
       id: "home",
       big: "Your Home",
       img: images.comeToYou,
+      address: null,
       body: "Facials, peels, acne treatments, consultations and makeup can all be done at your home, with no travel fee.",
       link: { href: "/mobile-service", label: "How home visits work" },
     },
@@ -76,7 +77,8 @@ export function HomeOrStudio() {
       id: "studio",
       big: "or My Studio",
       img: images.studio,
-      body: `${business.LOCATION_NOTE} in ${business.CITY}. Waxing, lash lifts, tinting and brow lamination are done here.`,
+      address: { street: business.STUDIO_ADDRESS, building: business.STUDIO_BUILDING },
+      body: "Waxing, lash lifts, tinting and brow lamination are done here.",
       link: { href: "/book#studio", label: "Studio address and directions" },
     },
   ];
@@ -107,6 +109,12 @@ export function HomeOrStudio() {
               </Curtain>
               <Reveal delay={0.2 + i * 0.12} className="mt-6">
                 <div>
+                  {h.address ? (
+                    <address className="mb-3 not-italic">
+                      <span className="display block text-[1.6rem] leading-tight text-pearl">{h.address.street}</span>
+                      <span className="mt-1 block text-[0.95rem] text-mist">{h.address.building}</span>
+                    </address>
+                  ) : null}
                   <p className="max-w-[48ch] text-mist">{h.body}</p>
                   <Link href={h.link.href} className="kicker deco-link mt-3 inline-flex min-h-11 items-center text-rose">
                     {h.link.label}
@@ -201,9 +209,9 @@ export function Lookbook() {
 /* ------------------------------------------------------------------ */
 
 const acts = [
-  { act: "Step 1", title: "Book", body: "Book online, or reach me by phone or email." },
-  { act: "Step 2", title: "Treatment", body: "We talk about your skin and goals first, then get started." },
-  { act: "Step 3", title: "Aftercare", body: "You leave with simple aftercare tips for the next few days." },
+  { act: "Scene 1", title: "Book", body: "Book online, or reach me by phone or email." },
+  { act: "Scene 2", title: "Treatment", body: "We talk about your skin and goals first, then get started." },
+  { act: "Scene 3", title: "Aftercare", body: "You leave with simple aftercare tips for the next few days." },
 ];
 
 export function Acts() {

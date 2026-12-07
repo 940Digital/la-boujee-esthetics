@@ -1,7 +1,8 @@
 // Prepares every photo in /public/photos for the site:
 //  1. Converts color photos to black and white once (the design prints all
 //     photos in B&W, so color data is wasted bytes). Already-B&W files are
-//     left alone, so this is safe to re-run.
+//     left alone, so this is safe to re-run. Before and after photos (any
+//     file ending in -before or -after) always stay in full color.
 //  2. Writes a tiny blurred preview of each photo to src/lib/photo-blur.ts,
 //     so a soft image shows instantly while the real one loads.
 // Run after adding or replacing a photo:  node scripts/prepare-photos.mjs
@@ -14,11 +15,12 @@ const blur = {};
 
 for (const f of files) {
   const path = `${dir}/${f}`;
+  const keepColor = /-(before|after)\.[a-z]+$/i.test(f);
   const { channels } = await sharp(path).stats();
   const isGray =
     channels.length === 1 ||
     (Math.abs(channels[0].mean - channels[1].mean) < 0.5 && Math.abs(channels[1].mean - channels[2].mean) < 0.5);
-  if (!isGray || channels.length > 1) {
+  if (!keepColor && (!isGray || channels.length > 1)) {
     let img = sharp(path).grayscale();
     // Same look as the old CSS filter (contrast 1.08, brightness 1.02), applied only once, to color originals
     if (!isGray) img = img.linear(1.08, -(128 * 0.08) + 128 * 0.02);

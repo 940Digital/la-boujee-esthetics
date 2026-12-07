@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { Bodoni_Moda, Josefin_Sans } from "next/font/google";
 import "./globals.css";
-import { business, linkServicePages, priceMenu } from "@/site.config";
+import { business, images, linkServicePages, priceMenu } from "@/site.config";
 import { MotionProvider } from "@/components/motion";
 import { JsonLd } from "@/components/JsonLd";
-import { bookingHref, isPlaceholder, priceRange } from "@/lib/site";
+import { bookingHref, directionsHref, isPlaceholder, priceRange } from "@/lib/site";
+import { areaServed, businessId, postalAddress } from "@/lib/schema";
 import { SiteHeader } from "@/components/editorial/SiteHeader";
 import { SiteFooter } from "@/components/editorial/SiteFooter";
 import { MobileBookBar } from "@/components/MobileBookBar";
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     default: `Esthetician in ${business.CITY}, ${business.STATE} | ${business.name}`,
     template: "%s",
   },
-  description: `${business.name}: a licensed and insured esthetician in ${business.CITY}, TX, with a studio and home visits in ${business.SERVICE_AREA.length} nearby towns.`,
+  description: `${business.name}: a licensed and insured esthetician in ${business.CITY}, ${business.STATE}, offering facials, peels, waxing and lash lifts in the studio or at your home.`,
   applicationName: business.name,
   openGraph: {
     type: "website",
@@ -57,22 +58,20 @@ function businessSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
-    "@id": `${url}/#business`,
+    "@id": businessId,
     name: business.name,
     url,
-    image: `${url}/og.png`,
-    description: `Licensed and insured esthetician in ${business.CITY}, TX offering facials, chemical peels, waxing, lash lifts, tinting and makeup, in the studio or at clients' homes.`,
+    image: [`${url}/og.png`, `${url}${images.ownerPortrait.src}`],
+    logo: `${url}/brand/logo-pink.png`,
+    description: `Licensed and insured esthetician in ${business.CITY}, ${business.STATE} offering facials, chemical peels, waxing, lash lifts, tinting and makeup, in the studio or at clients' homes.`,
     telephone: `+1-${digits.slice(0, 3)}-${digits.slice(3, 6)}-${digits.slice(6)}`,
     email: business.EMAIL,
-    address: {
-      "@type": "PostalAddress",
-      ...(isPlaceholder(business.STUDIO_ADDRESS) ? {} : { streetAddress: business.STUDIO_ADDRESS }),
-      addressLocality: business.CITY,
-      addressRegion: business.STATE,
-      postalCode: business.POSTAL_CODE,
-      addressCountry: "US",
-    },
-    areaServed: business.SERVICE_AREA.map((name) => ({ "@type": "City", name: `${name}, ${business.STATE}` })),
+    address: postalAddress(),
+    // geo (latitude/longitude) is left out: no coordinates are on file yet. Add
+    // geo: { "@type": "GeoCoordinates", latitude, longitude } once confirmed.
+    ...(directionsHref() ? { hasMap: directionsHref() } : {}),
+    // Denton, Denton County and every town she travels to for home visits.
+    areaServed: areaServed(true),
     // Days only for now. Once her times are known, switch to
     // openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: [...], opens: "09:00", closes: "17:00" }.
     openingHours: "Mo-Sa",

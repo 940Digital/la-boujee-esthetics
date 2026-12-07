@@ -11,9 +11,9 @@ import { lowerFirst, portraitIsPlaceholder, shown } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "About Laurel Porter, Denton Esthetician | Lá Boujee",
+  title: "About Laurel Porter, Esthetician in Denton, TX | Lá Boujee",
   description:
-    "Meet Laurel Porter, a licensed and insured Texas esthetician with a studio in Denton and home visits in 15 nearby towns. A solo practice.",
+    "Meet Laurel Porter, a licensed and insured esthetician in Denton, TX offering facials, peels, waxing and lash lifts in her studio or at your home.",
   path: "/about",
 });
 
@@ -34,7 +34,7 @@ export default function AboutPage() {
       <Opener
         photo={images.aboutCover}
         kicker="The profile"
-        title={`Meet ${business.OWNER_NAME}, Licensed and Insured Esthetician in ${business.CITY}`}
+        title={`Meet ${business.OWNER_NAME}, Licensed and Insured Esthetician`}
         crumbs={[{ href: "/about", name: "About" }]}
       >
         <BookButton />
@@ -54,24 +54,32 @@ export default function AboutPage() {
           <div>
             <Reveal>
               <h2 id="story" className="display text-[clamp(2.2rem,1.5rem+2.6vw,3.8rem)]">
-                Behind Lá&nbsp;Boujee
+                Behind the Scenes
               </h2>
               <RuleDraw className="mt-6 w-24 bg-rose" />
             </Reveal>
             <Reveal delay={0.1}>
+              {/* Her bio (OWNER_BIO in site.config.ts) replaces this whole block once it's filled in. */}
               <div className="mt-8 max-w-[62ch] space-y-5 text-graphite">
-                <p>
-                  <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a Texas-licensed and insured esthetician. Lá
-                  Boujee Esthetics is a solo practice, so I take care of every client myself.
-                </p>
-                <p>
-                  Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}, or
-                  I&apos;ll bring everything to your home in {business.SERVICE_AREA.slice(0, -1).join(", ")} or{" "}
-                  {business.SERVICE_AREA[business.SERVICE_AREA.length - 1]}, with no travel fee.
-                </p>
-                {bio.map((p) => (
-                  <p key={p}>{p}</p>
-                ))}
+                {bio.length ? (
+                  bio.map((p, i) => (
+                    <p key={p}>
+                      {i === 0 ? <span className="dropcap-letter">{p.charAt(0)}</span> : null}
+                      {i === 0 ? p.slice(1) : p}
+                    </p>
+                  ))
+                ) : (
+                  <>
+                    <p>
+                      <span className="dropcap-letter">I</span>&apos;m {business.OWNER_NAME}, a Texas-licensed and insured esthetician. Lá
+                      Boujee Esthetics is a solo practice, so I take care of every client myself.
+                    </p>
+                    <p>
+                      Come see me at my studio, {business.STUDIO_ADDRESS} in {business.CITY}, {lowerFirst(business.LOCATION_NOTE)}, or
+                      I&apos;ll bring everything to your home with no travel fee.
+                    </p>
+                  </>
+                )}
               </div>
             </Reveal>
             <Reveal delay={0.15}>

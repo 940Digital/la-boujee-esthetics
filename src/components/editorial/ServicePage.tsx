@@ -3,6 +3,7 @@ import { business, type ServiceSlug } from "@/site.config";
 import { fill, formatPrice, getService, priceGroupsFor, servicePath } from "@/lib/site";
 import type { MenuItem } from "@/site.config";
 import { pageMetadata } from "@/lib/seo";
+import { offeringSchema } from "@/lib/schema";
 import { BookButton } from "../BookButton";
 import { ImageSlot } from "../ImageSlot";
 import { BeforeAfterSlider } from "../BeforeAfterSlider";
@@ -19,7 +20,7 @@ const copy: Record<ServiceSlug, { about: string; cta: string }> = {
   "brows-and-lashes": { about: "Brows, lashes and makeup", cta: "Book brows, lashes or makeup" },
 };
 
-const steps = ["Step 1", "Step 2", "Step 3"];
+const steps = ["Scene 1", "Scene 2", "Scene 3"];
 
 export function serviceMetadata(slug: ServiceSlug) {
   const s = getService(slug);
@@ -43,17 +44,19 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
   // Only link to home visits from pages that offer them.
   const hasHomeVisits = s.offerings.some((o) => o.setting !== "studio");
   const url = business.SITE_URL;
+  // One Service per treatment: located in Denton, with a home-visit channel only where home visits are offered.
+  const pageUrl = `${url}${servicePath(s.slug)}`;
   const schema = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: s.name,
-      serviceType: s.offerings.map((o) => o.name),
-      description: fill(s.metaDescription),
-      url: `${url}${servicePath(s.slug)}`,
-      provider: { "@id": `${url}/#business` },
-      areaServed: { "@type": "City", name: `${business.CITY}, ${business.STATE}` },
-    },
+    ...s.offerings.map((o) =>
+      offeringSchema(
+        o,
+        pageUrl,
+        (o.prices ?? []).flatMap((p) => {
+          const m = findItem(p.item);
+          return m ? [{ name: m.name, price: m.price }] : [];
+        }),
+      ),
+    ),
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

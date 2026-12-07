@@ -9,9 +9,9 @@
  *
  * Verified facts (from the owner, safe to show):
  *   - Owner: Laurel Porter, licensed esthetician in the State of Texas, insured, solo practice
- *   - Studio: 1100 Dallas Dr, Denton, TX 76205, inside Burgess Chiropractic Office
+ *   - Studio: 1100 Dallas Dr, Denton, TX 76205, inside Burgess Chiropractic office
  *   - Available Monday through Saturday (times not given yet)
- *   - Home visits to 15 towns, no travel fee
+ *   - Home visits, no travel fee (travel arranged by contacting her)
  *   - Where each treatment happens (see services[].offerings)
  *   - The price menu (priceMenu below)
  *   - 24-hour cancellation; cash, Venmo, Zelle, Visa and Mastercard through Square
@@ -90,9 +90,17 @@ export const business = {
   /** Street line of the studio. */
   STUDIO_ADDRESS: "1100 Dallas Dr",
   POSTAL_CODE: "76205",
-  /** Where the studio is inside the building. */
-  LOCATION_NOTE: "Inside Burgess Chiropractic Office",
-  /** Towns she travels to for home visits, in her order. Shown as one list. */
+  /** The building the studio is in, shown in smaller type under the street line. */
+  STUDIO_BUILDING: "Burgess Chiropractic office",
+  /** Where the studio is inside the building, for use in a sentence. */
+  LOCATION_NOTE: "Inside Burgess Chiropractic office",
+  /**
+   * Towns she travels to for home visits (from the old "Where I travel"
+   * section, removed 2026-12-07 at the client's request). Schema only:
+   * fed to areaServed with SERVICE_COUNTY, never listed on the page.
+   * Visible copy says "Contact me for travel arrangements." instead.
+   */
+  SERVICE_COUNTY: "Denton County",
   SERVICE_AREA: [
     "Lake Dallas",
     "Corinth",
@@ -272,14 +280,14 @@ export const services: Service[] = [
     slug: "facials",
     name: "Facials and Peels",
     navName: "Facials and Peels",
-    h1: "Facials and Chemical Peels in Denton",
-    metaTitle: "Facials and Chemical Peels in Denton | Lá Boujee",
+    h1: "Facials and Chemical Peels",
+    metaTitle: "Facials and Chemical Peels in Denton, TX | Lá Boujee",
     metaDescription:
-      "Custom facials, chemical peels, acne treatments and skin consultations from a licensed and insured esthetician in Denton, at your home or in the studio.",
+      "Custom facials, chemical peels, acne treatments and skin care consultations in Denton, TX, from a licensed and insured esthetician, in the studio or at your home.",
     benefit: "Custom facials, chemical peels and acne treatments.",
-    where: "At your home or in my Denton studio",
+    where: "At your home or in my studio",
     intro: [
-      "I plan each treatment around your skin that day, using cleansing, exfoliation, extractions, masks and massage as needed.",
+      "Each treatment is planned around your skin care needs. I use cleansing, exfoliation, extractions, masks and massage as needed.",
     ],
     offerings: [
       {
@@ -308,7 +316,7 @@ export const services: Service[] = [
         name: "Skin Care Consultation",
         listName: "Skin care consultations",
         setting: "both",
-        body: "We go over your skin, your routine and your goals, and you leave with a plan.",
+        body: "We discuss your skin and skin care needs to establish treatments and a routine based on your goals.",
         prices: [{ item: "Skin Care Consultation" }],
       },
       {
@@ -321,7 +329,7 @@ export const services: Service[] = [
     ],
     detail: {
       image: {
-        src: "/photos/chemical-peel-skincare-ritual.jpg",
+        src: "/photos/hand-reaching-for-cream-jar.jpg",
         alt: "A hand reaching for an open jar of cream beside a small dropper bottle, in soft shadow",
         width: 1200,
         height: 1500,
@@ -335,7 +343,7 @@ export const services: Service[] = [
     ],
     related: ["brows-and-lashes", "waxing"],
     image: {
-      src: "/photos/facials-cream-mask.jpg",
+      src: "/photos/facial-cream-mask-brush.jpg",
       alt: "Black and white photo of a woman resting with eyes closed as a cream mask is brushed onto her face",
       width: 1200,
       height: 1500,
@@ -346,12 +354,12 @@ export const services: Service[] = [
     slug: "waxing",
     name: "Waxing",
     navName: "Waxing",
-    h1: "Facial, Underarm and Bikini Waxing in Denton",
-    metaTitle: "Facial, Underarm and Bikini Waxing in Denton | Lá Boujee",
+    h1: "Facial, Underarm and Bikini Waxing",
+    metaTitle: "Brow, Underarm and Bikini Waxing in Denton, TX | Lá Boujee",
     metaDescription:
-      "Brow shaping, lip or chin, underarm and bikini waxing from a licensed and insured esthetician in her Denton studio inside Burgess Chiropractic Office.",
+      "Brow shaping, lip or chin, underarm and bikini waxing in Denton, TX, from a licensed and insured esthetician at her studio inside Burgess Chiropractic office.",
     benefit: "Brow, lip, chin, underarm and bikini waxing.",
-    where: "Studio only, in Denton",
+    where: "Studio only",
     intro: [
       "All waxing is done at my studio. Wax removes hair from the root, so results last longer than shaving.",
     ],
@@ -387,7 +395,7 @@ export const services: Service[] = [
     ],
     detail: {
       image: {
-        src: "/photos/studio-still-life.jpg",
+        src: "/photos/towel-tea-light-tulips-still-life.jpg",
         alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",
         width: 1500,
         height: 1000,
@@ -401,7 +409,7 @@ export const services: Service[] = [
     ],
     related: ["brows-and-lashes", "facials"],
     image: {
-      src: "/photos/waxing-warm-wax.jpg",
+      src: "/photos/warm-wax-ribbon.jpg",
       alt: "Black and white close-up of a ribbon of warm wax falling from an applicator",
       width: 1200,
       height: 1500,
@@ -412,10 +420,10 @@ export const services: Service[] = [
     slug: "brows-and-lashes",
     name: "Brows, Lashes and Makeup",
     navName: "Brows and Lashes",
-    h1: "Lash Lifts, Tinting and Makeup in Denton",
-    metaTitle: "Lash Lift, Brow Tint and Makeup in Denton | Lá Boujee",
+    h1: "Lash Lifts, Tinting and Makeup",
+    metaTitle: "Lash Lift, Brow Tint and Lamination in Denton, TX | Lá Boujee",
     metaDescription:
-      "Lash lifts, lash and brow tinting and brow lamination in a Denton studio, plus makeup application and lessons at your home or in the studio.",
+      "Lash lifts, lash and brow tinting and brow lamination at a studio in Denton, TX, plus makeup application and lessons in the studio or at your home.",
     benefit: "Lash lifts, tinting, brow lamination and makeup.",
     where: "Studio only, except makeup",
     intro: [
@@ -464,7 +472,7 @@ export const services: Service[] = [
     ],
     related: ["facials", "waxing"],
     image: {
-      src: "/photos/lash-lift-curled-lashes.jpg",
+      src: "/photos/curled-natural-lashes.jpg",
       alt: "Black and white close-up of long, curled natural lashes framing an eye",
       width: 1200,
       height: 1500,
@@ -472,7 +480,7 @@ export const services: Service[] = [
     },
     detail: {
       image: {
-        src: "/photos/brows-mapping-diagram.jpg",
+        src: "/photos/brow-mapping-diagram.jpg",
         alt: "Printed brow mapping diagram: dashed guide lines from the nose and the eye mark where a brow should start, arch and end",
         width: 1200,
         height: 1500,
@@ -482,15 +490,15 @@ export const services: Service[] = [
     },
     beforeAfter: {
       before: {
-        src: "/photos/brow-lash-tint-before.jpg",
-        alt: "Before: a client's eyes with pale, straight lashes and light brows",
+        src: "/photos/lash-and-brow-tint-denton-tx-before.jpg",
+        alt: "Before a lash and brow appointment in Denton, TX: a client's eyes with pale, straight lashes and light brows",
         width: 1540,
         height: 770,
         aspect: "2 / 1",
       },
       after: {
-        src: "/photos/brow-lash-tint-after.jpg",
-        alt: "After: the same client's eyes with dark, lifted lashes and darker, defined brows",
+        src: "/photos/lash-and-brow-tint-denton-tx-after.jpg",
+        alt: "After a lash and brow appointment in Denton, TX: the same client's eyes with dark, lifted lashes and darker, defined brows",
         width: 1540,
         height: 770,
         aspect: "2 / 1",
@@ -507,23 +515,15 @@ export const services: Service[] = [
 export const images = {
   /** Services and Prices hero (stock stand-in). */
   servicesCover: {
-    src: "/photos/facials-cleanse.jpg",
+    src: "/photos/facial-cleanser-rinse.jpg",
     alt: "Black and white profile of a woman with eyes closed, rinsing a foamy cleanser from her face",
     width: 1200,
     height: 1500,
     aspect: "4 / 5",
   },
-  /** Services and Prices body photo (stock stand-in). */
-  servicesBody: {
-    src: "/photos/makeup-brushes.jpg",
-    alt: "Black and white close-up of makeup brushes laid in a case",
-    width: 1200,
-    height: 1500,
-    aspect: "3 / 2",
-  },
   /** About hero (stock stand-in, no face so it never reads as Laurel). */
   aboutCover: {
-    src: "/photos/waxing-towels-tea-lights.jpg",
+    src: "/photos/rolled-towels-tea-lights.jpg",
     alt: "Two rolled towels with lit tea lights in glass holders",
     width: 1200,
     height: 1500,
@@ -531,7 +531,7 @@ export const images = {
   },
   /** Book and Contact hero (stock stand-in). */
   bookCover: {
-    src: "/photos/book-rotary-telephone.jpg",
+    src: "/photos/vintage-rotary-telephone.jpg",
     alt: "A black vintage rotary telephone with the receiver off the hook on a white table",
     width: 1500,
     height: 1000,
@@ -539,23 +539,15 @@ export const images = {
   },
   /** Book and Contact body photo (stock stand-in). */
   bookBody: {
-    src: "/photos/studio-still-life.jpg",
+    src: "/photos/towel-tea-light-tulips-still-life.jpg",
     alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",
     width: 1500,
     height: 1000,
     aspect: "4 / 5",
   },
-  /** Mobile Service body photo, under Where I travel (stock stand-in). */
-  travel: {
-    src: "/photos/mobile-vintage-suitcases.jpg",
-    alt: "Two vintage suitcases, one leather and one trimmed with stitching and metal corners",
-    width: 1500,
-    height: 1000,
-    aspect: "3 / 2",
-  },
   /** Homepage cover. Full 4:5 frame of the finger-waves portrait (stock). */
   cover: {
-    src: "/photos/cover-finger-waves.jpg",
+    src: "/photos/vintage-finger-waves-portrait.jpg",
     alt: "Black and white portrait of a woman with sculpted vintage finger waves, soft matte lips and a tulle collar",
     width: 1600,
     height: 2000,
@@ -563,21 +555,22 @@ export const images = {
   },
   /** Her real headshot (sent by Owen 2026-11-18), cropped to 4:5 and printed B&W like every photo. */
   ownerPortrait: {
-    src: "/photos/owner-laurel-porter.jpg",
-    alt: "Portrait of Laurel Porter, licensed esthetician and owner of Lá Boujee Esthetics",
+    src: "/photos/laurel-porter-esthetician-denton-tx.jpg",
+    alt: "Black and white portrait of Laurel Porter, licensed esthetician and owner of Lá Boujee Esthetics in Denton, TX",
     width: 1200,
     height: 1500,
     aspect: "4 / 5",
   },
+  /** Home visits photo (homepage and Mobile Service). Stock stand-in until Laurel's new photos arrive. */
   comeToYou: {
-    src: "/photos/come-to-you-vanity.jpg",
-    alt: "A vintage dressing table with a tilting mirror, a folding fan and a sconce in a papered bedroom",
+    src: "/photos/vintage-suitcases.jpg",
+    alt: "Two vintage suitcases, one leather and one trimmed with stitching and metal corners",
     width: 1500,
     height: 1000,
     aspect: "3 / 2",
   },
   studio: {
-    src: "/photos/studio-still-life.jpg",
+    src: "/photos/towel-tea-light-tulips-still-life.jpg",
     alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",
     width: 1500,
     height: 1000,

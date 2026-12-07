@@ -12,7 +12,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 /** Cover lines. Each one is a verified fact, set like the teasers on a 1950s fashion cover. */
 const coverLines = [
-  { kicker: "The studio", line: `In ${business.CITY}, ${lowerFirst(business.LOCATION_NOTE)}.` },
+  { kicker: "The studio", line: `${business.STUDIO_ADDRESS}, ${lowerFirst(business.LOCATION_NOTE)}.` },
   { kicker: "Home visits", line: "Across Denton County and nearby, with no travel fee." },
   { kicker: "The menu", line: "Facials, peels, waxing, brows, lashes and makeup." },
 ];
@@ -32,7 +32,7 @@ export function Cover() {
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0"
-        style={{ background: "radial-gradient(ellipse 70% 55% at 30% 105%, rgba(212,80,140,0.32), transparent 70%)" }}
+        style={{ background: "radial-gradient(ellipse 70% 55% at 70% 105%, rgba(212,80,140,0.32), transparent 70%)" }}
       />
 
       <div className="relative mx-auto grid max-w-[1400px] lg:static lg:min-h-[max(100svh,820px)] lg:grid-cols-[1fr_0.95fr]">
@@ -46,8 +46,8 @@ export function Cover() {
           <Image src={logo} alt="Lá Boujee Esthetics" width={260} height={189} priority className="h-auto w-[44vw] max-w-[220px]" />
         </motion.div>
 
-        {/* the portrait: full height on desktop, a tall frame on phones */}
-        <div className="relative order-1 h-[44svh] min-h-[330px] lg:absolute lg:inset-y-0 lg:right-0 lg:order-2 lg:h-auto lg:w-[48%]">
+        {/* the portrait: full height on the left on desktop, so she looks across at the text; a tall frame on phones */}
+        <div className="relative order-1 h-[44svh] min-h-[330px] lg:absolute lg:inset-y-0 lg:left-0 lg:h-auto lg:w-[48%]">
           <motion.div
             className="bw grain absolute inset-0 overflow-hidden"
             initial={{ opacity: 0.6 }}
@@ -62,19 +62,21 @@ export function Cover() {
                 priority
                 {...blurProps(images.cover.src)}
                 sizes="(min-width: 1024px) 48vw, 100vw"
-                className="object-cover object-[50%_22%]"
+                className="object-cover object-[50%_22%] lg:object-[42%_22%]"
               />
             </motion.div>
           </motion.div>
           {/* fade the photo into the page so the cover reads as one piece */}
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-ink/40 lg:bg-gradient-to-r lg:from-ink lg:via-ink/5 lg:to-transparent" />
+          {/* phones: fade top and bottom. Desktop: a narrow fade on the text side only, so it never covers her face. */}
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-ink/40 lg:hidden" />
+          <div aria-hidden className="absolute inset-0 hidden lg:block" style={{ background: "linear-gradient(to left, #121212 0%, rgba(18,18,18,0.55) 7%, transparent 18%)" }} />
           {/* keeps the running header legible where it crosses the photo */}
           <div aria-hidden className="absolute inset-x-0 top-0 hidden h-44 bg-gradient-to-b from-ink/85 to-transparent lg:block" />
 
         </div>
 
         {/* the cover text */}
-        <div className="relative z-10 order-2 flex flex-col justify-end px-6 pb-16 pt-2 lg:order-1 lg:justify-center lg:px-12 lg:pb-16 lg:pt-32 xl:pl-16 xl:pt-40">
+        <div className="relative z-10 order-2 flex flex-col justify-end px-6 pb-16 pt-2 lg:col-start-2 lg:justify-center lg:px-12 lg:pb-16 lg:pt-32 xl:pr-16 xl:pt-40">
           <motion.div
             className="mb-8 hidden lg:block"
             initial={{ opacity: 0, y: -14 }}
@@ -94,7 +96,7 @@ export function Cover() {
             animate={{ opacity: 1, y: 0 }}
             transition={t(0.55, 1.1)}
           >
-            Facials, Waxing and Lash Lifts in {business.CITY}
+            Facials, Waxing and Lash Lifts
           </motion.h1>
 
           <ul className="mt-8 max-w-[46ch] border-t border-silver/30">
