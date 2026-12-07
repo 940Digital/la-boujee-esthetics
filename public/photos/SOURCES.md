@@ -5,11 +5,6 @@ All photos are from Unsplash (free under the Unsplash License, no attribution re
 | File | Unsplash photo id |
 | --- | --- |
 | vintage-finger-waves-portrait.jpg (homepage cover) | 1654168080461-87e8081d68c7 |
-| gallery-opera-gloves.jpg | 1684781610288-0d717ac187f5 |
-| gallery-wide-brim-hat.jpg | 1495462911434-be47104d70fa |
-| gallery-polka-dot.jpg | 1653688257587-004cb9193bd4 |
-| gallery-off-shoulder-gown.jpg | 1626818590179-66ae6d62b8cf |
-| gallery-luminous-profile.jpg | 1440589473619-3cde28941638 |
 | facial-cream-mask-brush.jpg | 1616394584738-fc6e612e71b9 |
 | tinting-brow-close-up.jpg | 1685702673311-e7c4ce28e561 |
 | warm-wax-ribbon.jpg | 1696192410531-dc179772a0e8 (cropped above the branded jar) |
@@ -19,7 +14,6 @@ All photos are from Unsplash (free under the Unsplash License, no attribution re
 | facial-cleanser-rinse.jpg (Services and Prices hero) | 1785464430198-db2994acbcbd |
 | rolled-towels-tea-lights.jpg (About hero) | 1706795033917-dee116e7cba2 |
 | vintage-rotary-telephone.jpg (Book and Contact hero) | 1525598912003-663126343e1f |
-| vintage-suitcases.jpg (homepage Your Home card and Mobile Service hero, stand-in until her new photos arrive) | 1762883691346-0bf3da20c4b7 |
 
 Each inner page has one hero and one body photo. Body photos: hand-reaching-for-cream-jar.jpg (Facials), towel-tea-light-tulips-still-life.jpg (Waxing, Book and Contact), brow-mapping-diagram.jpg (Brows, Laurel's own), laurel-porter-esthetician-denton-tx.jpg (About, Laurel's own). Every stock photo is a stand-in until Laurel sends her own studio and treatment photos.
 
@@ -32,3 +26,8 @@ Each inner page has one hero and one body photo. Body photos: hand-reaching-for-
 Removed 2026-12-07 (client request): come-to-you-vanity.jpg (old vanity photo, replaced by the suitcases until new photos arrive) and makeup-brushes.jpg (she does very little makeup; do not replace with makeup imagery).
 
 Before and after photos must show in FULL COLOR (client request 2026-12-07). prepare-photos.mjs leaves any file ending in -before or -after untouched.
+
+## Added 2026-12-07 (sent by Laurel via Owen)
+
+- old-hollywood-film-strips-palace.jpg and old-hollywood-film-strips-roxy.jpg: ChatGPT-made film-strip collages, B&W. Inspiration only, never presented as her work or clients. Replaced the five stock gallery frames.
+- vintage-dressing-room-vanity.jpg: home visits photo, replaced the suitcases. The original showed a "Bette Davis" name sign and writing on the door; both were removed (crop and retouch). Source and rights of the photo are unconfirmed.

@@ -561,12 +561,12 @@ export const images = {
     height: 1500,
     aspect: "4 / 5",
   },
-  /** Home visits photo (homepage and Mobile Service). Stock stand-in until Laurel's new photos arrive. */
+  /** Home visits photo (homepage and Mobile Service). Sent by Laurel; cropped to leave the name sign out. */
   comeToYou: {
-    src: "/photos/vintage-suitcases.jpg",
-    alt: "Two vintage suitcases, one leather and one trimmed with stitching and metal corners",
-    width: 1500,
-    height: 1000,
+    src: "/photos/vintage-dressing-room-vanity.jpg",
+    alt: "Vintage dressing room with a bulb-lit mirror, bottles and flowers on a long vanity and an upholstered chair",
+    width: 1402,
+    height: 935,
     aspect: "3 / 2",
   },
   studio: {
@@ -576,41 +576,21 @@ export const images = {
     height: 1000,
     aspect: "3 / 2",
   },
+  /** "The Old Hollywood Look" on the homepage: two film-strip collages sent by Laurel. */
   gallery: [
     {
-      src: "/photos/gallery-opera-gloves.jpg",
-      alt: "Woman in long black opera gloves and a satin gown, framing her face with her hands",
-      width: 1400,
-      height: 1400,
-      aspect: "1 / 1",
+      src: "/photos/old-hollywood-film-strips-palace.jpg",
+      alt: "Black and white film-strip collage of 1940s and 50s glamour portraits, with a theater marquee, a perfume tray and a dressing room",
+      width: 1536,
+      height: 1024,
+      aspect: "3 / 2",
     },
     {
-      src: "/photos/gallery-wide-brim-hat.jpg",
-      alt: "Bare-shouldered woman in a wide-brim black hat against a black backdrop",
-      width: 1000,
-      height: 1000,
-      aspect: "1 / 1",
-    },
-    {
-      src: "/photos/gallery-polka-dot.jpg",
-      alt: "Woman in a polka-dot dress with pinned vintage curls, seated on a classic car",
-      width: 1000,
-      height: 1000,
-      aspect: "1 / 1",
-    },
-    {
-      src: "/photos/gallery-off-shoulder-gown.jpg",
-      alt: "Woman in an off-shoulder gown against a dark studio backdrop, hand resting at her shoulder",
-      width: 1000,
-      height: 1000,
-      aspect: "1 / 1",
-    },
-    {
-      src: "/photos/gallery-luminous-profile.jpg",
-      alt: "Soft-lit black and white profile of a woman with luminous skin and loose curls",
-      width: 1000,
-      height: 1000,
-      aspect: "1 / 1",
+      src: "/photos/old-hollywood-film-strips-roxy.jpg",
+      alt: "Black and white film-strip collage of vintage waves and red-carpet poses, with a theater marquee, flowers and a lit vanity mirror",
+      width: 1402,
+      height: 1122,
+      aspect: "5 / 4",
     },
   ],
 } satisfies Record<string, ImageSlot | ImageSlot[]>;
