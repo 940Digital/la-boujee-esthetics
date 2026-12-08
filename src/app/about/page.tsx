@@ -7,7 +7,7 @@ import { Reviews } from "@/components/Reviews";
 import { Curtain, Fade, Reveal, RuleDraw } from "@/components/motion";
 import { Opener } from "@/components/editorial/Opener";
 import { CloseUp } from "@/components/editorial/Spreads";
-import { lowerFirst, portraitIsPlaceholder, shown } from "@/lib/site";
+import { bookingHref, isExternal, lowerFirst, portraitIsPlaceholder, shown } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -16,6 +16,27 @@ export const metadata = pageMetadata({
     "Meet Laurel Porter, a licensed and insured esthetician in Denton, TX offering facials, peels, waxing and lash lifts in her studio or at your home.",
   path: "/about",
 });
+
+/** Turns the booking phrase inside a bio paragraph into a link. */
+function withBookingLink(text: string) {
+  const phrase = business.OWNER_BIO_BOOKING_TEXT;
+  const at = text.indexOf(phrase);
+  if (at === -1) return text;
+  const href = bookingHref();
+  return (
+    <>
+      {text.slice(0, at)}
+      <a
+        href={href}
+        {...(isExternal(href) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        className="text-rose-ink underline decoration-rose-ink/40 underline-offset-4"
+      >
+        {phrase}
+      </a>
+      {text.slice(at + phrase.length)}
+    </>
+  );
+}
 
 export default function AboutPage() {
   const bio = shown(business.OWNER_BIO);
@@ -65,7 +86,7 @@ export default function AboutPage() {
                   bio.map((p, i) => (
                     <p key={p}>
                       {i === 0 ? <span className="dropcap-letter">{p.charAt(0)}</span> : null}
-                      {i === 0 ? p.slice(1) : p}
+                      {withBookingLink(i === 0 ? p.slice(1) : p)}
                     </p>
                   ))
                 ) : (

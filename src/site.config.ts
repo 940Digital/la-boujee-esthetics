@@ -132,11 +132,13 @@ export const business = {
   /** Opening and closing times. Hidden until filled in. */
   HOURS_TIMES: "[HOURS: opening and closing times, e.g. 9am to 6pm]",
 
-  /** Bio paragraphs in her own words. Hidden until filled in. */
+  /** Bio paragraphs in her own words. Straight apostrophes only (see the body font). */
   OWNER_BIO: [
-    "[OWNER_BIO_PARAGRAPH_1: how I got into esthetics, in my own words]",
-    "[OWNER_BIO_PARAGRAPH_2: what I love about the work and how I treat clients]",
+    "Laurel Porter is a licensed Esthetician in Texas and owner of Lá Boujee Esthetics. You want to achieve the healthiest and cleanest level of skincare possible. Laurel started in the skincare and makeup industry as early as high school and she regularly maintains contemporary industry certifications, so she understands the importance of your skincare routine. Laurel knows the skincare secret: it's healthiest when it's nourished properly, and only then will your makeup simply look its best! Schedule an appointment today for a consultation and facial and get your skin looking and feeling its Lá Boujee best.",
+    "I'm passionate about what I do and look forward to working with you. Healthy skin is beautiful skin!",
   ],
+  /** Words inside the bio that link to online booking. */
+  OWNER_BIO_BOOKING_TEXT: "Schedule an appointment today",
 } as const;
 
 /* ------------------------------------------------------------------ */
