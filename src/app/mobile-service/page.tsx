@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { business, images, policies } from "@/site.config";
 import { BookButton } from "@/components/BookButton";
+import { ImageSlot } from "@/components/ImageSlot";
 import { JsonLd } from "@/components/JsonLd";
-import { Reveal, RuleDraw, Stagger, StaggerItem } from "@/components/motion";
+import { Fade, Reveal, RuleDraw, Stagger, StaggerItem } from "@/components/motion";
 import { Opener } from "@/components/editorial/Opener";
 import { CloseUp } from "@/components/editorial/Spreads";
 import { isPlaceholder, offeringsBySetting, servicePath, shown } from "@/lib/site";
@@ -128,7 +129,12 @@ export default function MobileServicePage() {
             ))}
           </Stagger>
           <div className="mt-10 grid gap-6 md:grid-cols-[0.9fr_1.1fr] md:gap-16">
-            <h3 className="display text-[1.9rem] leading-tight">Getting your space ready</h3>
+            <div>
+              <h3 className="display text-[1.9rem] leading-tight">Getting your space ready</h3>
+              <Fade className="mt-6 max-w-[460px]">
+                <ImageSlot slot={images.luggage} sizes="(min-width: 768px) 460px, 92vw" />
+              </Fade>
+            </div>
             <div>
               <ul className="border-t-2 border-ink">
                 {ready.map((r) => (

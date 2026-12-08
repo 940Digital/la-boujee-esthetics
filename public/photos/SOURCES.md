@@ -5,6 +5,7 @@ Stock photos are from Unsplash (free under the Unsplash License, no attribution 
 | File | Unsplash photo id |
 | --- | --- |
 | vintage-finger-waves-portrait.jpg (homepage cover) | 1654168080461-87e8081d68c7 |
+| vintage-suitcases.jpg (Mobile Service) | 1762883691346-0bf3da20c4b7 |
 | hand-reaching-for-cream-jar.jpg | 1552046122-03184de85e08 (cropped above a branded sheet mask) |
 | facial-cleanser-rinse.jpg (Services and Prices hero) | 1785464430198-db2994acbcbd |
 | facial-cream-mask-brush.jpg | 1616394584738-fc6e612e71b9 |
@@ -51,3 +52,5 @@ Laurel says she found all of these labeled public domain (relayed 2026-12-08, no
 The homepage film strip was removed 2026-12-07 and restored 2026-12-08 with these five portraits only (Owen).
 
 Actress photos are kept off the service pages (Services and Prices, Facials, Waxing, Brows and Lashes): Owen, 2026-12-08.
+
+vintage-suitcases.jpg (the luggage photo) was restored 2026-12-08 at Laurel's request; it sits beside "Getting your space ready" on Mobile Service.
