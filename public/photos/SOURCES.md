@@ -44,8 +44,8 @@ From the zip "Lá Boujee Esthetics photos (from Laurel, Dec 7)". These are real 
 | gallery-pixie-crop.jpg | Audrey Hepburn, Funny Face | Homepage film strip |
 | gallery-brooch-curls.jpg | Hedy Lamarr, 1944 | Homepage film strip |
 | gallery-sheer-headscarf.jpg | Ingrid Bergman, Casablanca | Homepage film strip |
-| gallery-resting-hand.jpg | Ann Sheridan | Homepage film strip |
-| gallery-platinum-fur.jpg | Jean Harlow | Homepage film strip |
+| gallery-long-waves.jpg | Lauren Bacall, 1945 | Homepage film strip |
+| gallery-white-halter.jpg | Rita Hayworth, Blood and Sand | Homepage film strip |
 
 Laurel says she found all of these labeled public domain (relayed 2026-12-08, not verified). That would cover photo copyright only, not use of a likeness.
 
