@@ -587,6 +587,79 @@ export const images = {
     height: 878,
     aspect: "4 / 5",
   },
+  /** "The Old Hollywood Look" film strip on the homepage: model frames and vintage portraits. */
+  gallery: [
+    {
+      src: "/photos/gallery-opera-gloves.jpg",
+      alt: "Woman in long black opera gloves and a satin gown, framing her face with her hands",
+      width: 1400,
+      height: 1400,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-pixie-crop.jpg",
+      alt: "Vintage Hollywood portrait of a woman with a short fringe and drop earring, gazing upward",
+      width: 376,
+      height: 376,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-wide-brim-hat.jpg",
+      alt: "Bare-shouldered woman in a wide-brim black hat against a black backdrop",
+      width: 1000,
+      height: 1000,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-brooch-curls.jpg",
+      alt: "Vintage Hollywood portrait of a woman with dark curls and a brooch on a black dress",
+      width: 827,
+      height: 827,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-polka-dot.jpg",
+      alt: "Woman in a polka-dot dress with pinned vintage curls, seated on a classic car",
+      width: 1000,
+      height: 1000,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-sheer-headscarf.jpg",
+      alt: "Vintage Hollywood portrait of a woman in a sheer headscarf, softly lit",
+      width: 736,
+      height: 736,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-off-shoulder-gown.jpg",
+      alt: "Woman in an off-shoulder gown against a dark studio backdrop, hand resting at her shoulder",
+      width: 1000,
+      height: 1000,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-resting-hand.jpg",
+      alt: "Vintage Hollywood portrait of a woman with waved hair resting her cheek on her hand",
+      width: 457,
+      height: 457,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-luminous-profile.jpg",
+      alt: "Soft-lit black and white profile of a woman with luminous skin and loose curls",
+      width: 1000,
+      height: 1000,
+      aspect: "1 / 1",
+    },
+    {
+      src: "/photos/gallery-platinum-fur.jpg",
+      alt: "Vintage Hollywood portrait of a woman with platinum curls looking over her bare shoulder",
+      width: 448,
+      height: 448,
+      aspect: "1 / 1",
+    },
+  ],
   /** Film-strip collage on the About page (sent by Laurel). */
   aboutFilm: {
     src: "/photos/old-hollywood-film-strips-palace.jpg",
@@ -603,7 +676,7 @@ export const images = {
     height: 1122,
     aspect: "5 / 4",
   },
-} satisfies Record<string, ImageSlot>;
+} satisfies Record<string, ImageSlot | ImageSlot[]>;
 
 /* ------------------------------------------------------------------ */
 /* Reviews (hidden until showReviews is true)                          */

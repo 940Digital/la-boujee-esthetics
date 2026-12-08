@@ -5,6 +5,11 @@ Stock photos are from Unsplash (free under the Unsplash License, no attribution 
 | File | Unsplash photo id |
 | --- | --- |
 | vintage-finger-waves-portrait.jpg (homepage cover) | 1654168080461-87e8081d68c7 |
+| gallery-opera-gloves.jpg | 1684781610288-0d717ac187f5 |
+| gallery-wide-brim-hat.jpg | 1495462911434-be47104d70fa |
+| gallery-polka-dot.jpg | 1653688257587-004cb9193bd4 |
+| gallery-off-shoulder-gown.jpg | 1626818590179-66ae6d62b8cf |
+| gallery-luminous-profile.jpg | 1440589473619-3cde28941638 |
 | facial-cream-mask-brush.jpg | 1616394584738-fc6e612e71b9 |
 | tinting-brow-close-up.jpg | 1685702673311-e7c4ce28e561 |
 | warm-wax-ribbon.jpg | 1696192410531-dc179772a0e8 (cropped above the branded jar) |
@@ -41,3 +46,12 @@ From the zip "Lá Boujee Esthetics photos (from Laurel, Dec 7)". These are real 
 | hollywood-portrait-white-halter-gown.jpg | Rita Hayworth, Blood and Sand | Waxing |
 | hollywood-portrait-long-waves.jpg | Lauren Bacall, 1945 | Book and Contact |
 | hollywood-portrait-braided-updo.jpg | Ava Gardner, Show Boat 1951 | Homepage, beside the questions |
+| gallery-pixie-crop.jpg | Audrey Hepburn, Funny Face | Homepage film strip |
+| gallery-brooch-curls.jpg | Hedy Lamarr, 1944 | Homepage film strip |
+| gallery-sheer-headscarf.jpg | Ingrid Bergman, Casablanca | Homepage film strip |
+| gallery-resting-hand.jpg | Ann Sheridan | Homepage film strip |
+| gallery-platinum-fur.jpg | Jean Harlow | Homepage film strip |
+
+Laurel says she found all of these labeled public domain (relayed 2026-12-08, not verified). That would cover photo copyright only, not use of a likeness.
+
+The homepage film strip was removed 2026-12-07 and restored 2026-12-08 (Owen).
