@@ -26,8 +26,6 @@ export type ImageSlot = {
   height: number;
   /** CSS aspect-ratio, kept in sync with width/height. */
   aspect: string;
-  /** CSS object-position for page headers, where phones crop tall photos. */
-  focus?: string;
 };
 
 export type ServiceSlug = "facials" | "waxing" | "brows-and-lashes";
@@ -331,10 +329,10 @@ export const services: Service[] = [
     ],
     detail: {
       image: {
-        src: "/photos/hollywood-portrait-platinum-curls.jpg",
-        alt: "Black and white vintage Hollywood portrait of a woman with platinum curls and glowing skin, looking over her shoulder",
-        width: 779,
-        height: 974,
+        src: "/photos/hand-reaching-for-cream-jar.jpg",
+        alt: "A hand reaching for an open jar of cream beside a small dropper bottle, in soft shadow",
+        width: 1200,
+        height: 1500,
         aspect: "4 / 5",
       },
     },
@@ -397,10 +395,10 @@ export const services: Service[] = [
     ],
     detail: {
       image: {
-        src: "/photos/hollywood-portrait-white-halter-gown.jpg",
-        alt: "Black and white vintage Hollywood portrait of a woman in a white halter gown seated on a striped sofa",
-        width: 814,
-        height: 1018,
+        src: "/photos/towel-tea-light-tulips-still-life.jpg",
+        alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",
+        width: 1500,
+        height: 1000,
         aspect: "4 / 5",
       },
     },
@@ -515,14 +513,13 @@ export const services: Service[] = [
 /* ------------------------------------------------------------------ */
 
 export const images = {
-  /** Services and Prices hero (vintage Hollywood portrait). */
+  /** Services and Prices hero (stock stand-in). */
   servicesCover: {
-    src: "/photos/hollywood-portrait-off-shoulder-gown.jpg",
-    alt: "Black and white vintage Hollywood portrait of a woman with dark curls, a jeweled necklace and an off-shoulder gown",
-    width: 819,
-    height: 1024,
+    src: "/photos/facial-cleanser-rinse.jpg",
+    alt: "Black and white profile of a woman with eyes closed, rinsing a foamy cleanser from her face",
+    width: 1200,
+    height: 1500,
     aspect: "4 / 5",
-    focus: "50% 0%",
   },
   /** About hero (stock stand-in, no face so it never reads as Laurel). */
   aboutCover: {

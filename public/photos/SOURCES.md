@@ -5,6 +5,8 @@ Stock photos are from Unsplash (free under the Unsplash License, no attribution 
 | File | Unsplash photo id |
 | --- | --- |
 | vintage-finger-waves-portrait.jpg (homepage cover) | 1654168080461-87e8081d68c7 |
+| hand-reaching-for-cream-jar.jpg | 1552046122-03184de85e08 (cropped above a branded sheet mask) |
+| facial-cleanser-rinse.jpg (Services and Prices hero) | 1785464430198-db2994acbcbd |
 | facial-cream-mask-brush.jpg | 1616394584738-fc6e612e71b9 |
 | tinting-brow-close-up.jpg | 1685702673311-e7c4ce28e561 |
 | warm-wax-ribbon.jpg | 1696192410531-dc179772a0e8 (cropped above the branded jar) |
@@ -13,7 +15,7 @@ Stock photos are from Unsplash (free under the Unsplash License, no attribution 
 | rolled-towels-tea-lights.jpg (About hero) | 1706795033917-dee116e7cba2 |
 | vintage-rotary-telephone.jpg (Book and Contact hero) | 1525598912003-663126343e1f |
 
-Each inner page has one hero and one body photo. Body photos: hollywood-portrait-platinum-curls.jpg (Facials), hollywood-portrait-white-halter-gown.jpg (Waxing), hollywood-portrait-long-waves.jpg (Book and Contact), brow-mapping-diagram.jpg (Brows, Laurel's own), laurel-porter-esthetician-denton-tx.jpg (About, Laurel's own). Every stock photo is a stand-in until Laurel sends her own studio and treatment photos.
+Each inner page has one hero and one body photo. Body photos: hand-reaching-for-cream-jar.jpg (Facials), towel-tea-light-tulips-still-life.jpg (Waxing), hollywood-portrait-long-waves.jpg (Book and Contact), brow-mapping-diagram.jpg (Brows, Laurel's own), laurel-porter-esthetician-denton-tx.jpg (About, Laurel's own). Every stock photo is a stand-in until Laurel sends her own studio and treatment photos.
 
 ## Client photos (not stock)
 
@@ -36,9 +38,6 @@ From the zip "Lá Boujee Esthetics photos (from Laurel, Dec 7)". These are real 
 
 | File | Who | Where |
 | --- | --- | --- |
-| hollywood-portrait-off-shoulder-gown.jpg | Hedy Lamarr, 1948 | Services and Prices hero |
-| hollywood-portrait-platinum-curls.jpg | Jean Harlow, 1933 (Hurrell) | Facials |
-| hollywood-portrait-white-halter-gown.jpg | Rita Hayworth, Blood and Sand | Waxing |
 | hollywood-portrait-long-waves.jpg | Lauren Bacall, 1945 | Book and Contact |
 | hollywood-portrait-braided-updo.jpg | Ava Gardner, Show Boat 1951 | Homepage, beside the questions |
 | gallery-pixie-crop.jpg | Audrey Hepburn, Funny Face | Homepage film strip |
@@ -50,3 +49,5 @@ From the zip "Lá Boujee Esthetics photos (from Laurel, Dec 7)". These are real 
 Laurel says she found all of these labeled public domain (relayed 2026-12-08, not verified). That would cover photo copyright only, not use of a likeness.
 
 The homepage film strip was removed 2026-12-07 and restored 2026-12-08 with these five portraits only (Owen).
+
+Actress photos are kept off the service pages (Services and Prices, Facials, Waxing, Brows and Lashes): Owen, 2026-12-08.
