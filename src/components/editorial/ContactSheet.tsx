@@ -28,7 +28,7 @@ function SprocketColumn() {
 }
 
 /*
-  A photographer's contact sheet: two rows of five frames. The pick is
+  A photographer's contact sheet: five frames. The pick is
   circled in her pink like a grease pencil, and the loop redraws each time
   the sheet scrolls into view.
 */
@@ -46,27 +46,27 @@ export function ContactSheet() {
             </h2>
           </div>
           <p className="max-w-[40ch] text-graphite">
-            The 1940s and 50s style that inspired Lá Boujee: opera gloves, wide-brim hats and pinned curls.
+            The classic Hollywood style that inspired Lá Boujee: soft waves, pinned curls and glowing skin.
           </p>
         </Reveal>
 
         <Reveal delay={0.1} className="mt-12">
           {/* phones: the strip runs top to bottom with holes down both edges.
               md and up: it lies across the page with holes along the top and bottom. */}
-          <div className="mx-auto max-w-[460px] bg-[#0d0d0d] shadow-[0_24px_60px_-30px_rgba(18,18,18,0.6)] md:max-w-none md:py-1">
+          <div className="mx-auto max-w-[420px] bg-[#0d0d0d] shadow-[0_24px_60px_-30px_rgba(18,18,18,0.6)] md:max-w-none md:py-1">
             <div className="hidden md:block">
               <Sprockets />
             </div>
             <div className="flex md:block">
               <SprocketColumn />
-              <ul className="grid flex-1 grid-cols-2 gap-x-2 gap-y-3 py-3 md:grid-cols-5 md:px-2 md:py-1">
+              <ul className="grid flex-1 gap-4 py-3 md:grid-cols-5 md:gap-2 md:px-2 md:py-0">
                 {frames.map((f, i) => (
                   <li key={f.src} className="relative">
                     <p aria-hidden className="mb-1 font-sans text-[0.7rem] font-semibold tracking-[0.2em] text-silver">
                       {String(i + 1).padStart(2, "0")}
                     </p>
                     <div className="bw grain relative aspect-square overflow-hidden">
-                      <Image src={f.src} alt={f.alt} fill sizes="(min-width: 768px) 20vw, 220px" {...blurProps(f.src)} className="object-cover" />
+                      <Image src={f.src} alt={f.alt} fill sizes="(min-width: 768px) 20vw, 380px" {...blurProps(f.src)} className="object-cover" />
                     </div>
                     {i === 0 ? (
                       <svg
