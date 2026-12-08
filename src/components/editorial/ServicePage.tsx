@@ -1,9 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import { business, type ServiceSlug } from "@/site.config";
 import { fill, formatPrice, getService, priceGroupsFor, servicePath } from "@/lib/site";
 import type { MenuItem } from "@/site.config";
 import { pageMetadata } from "@/lib/seo";
 import { offeringSchema } from "@/lib/schema";
+import { blurProps } from "@/lib/blur";
 import { BookButton } from "../BookButton";
 import { ImageSlot } from "../ImageSlot";
 import { BeforeAfterSlider } from "../BeforeAfterSlider";
@@ -258,12 +260,23 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
               <Fade key={r.slug} delay={0.08 * i}>
                 <Link
                   href={servicePath(r.slug)}
-                  className="group flex h-full min-h-[120px] flex-col justify-end sm:min-h-[180px] sm:justify-between bg-ink p-5 text-pearl transition-colors duration-500 hover:bg-wine md:min-h-[220px] md:p-8"
+                  className="group relative isolate flex h-full min-h-[160px] flex-col justify-end overflow-hidden bg-ink p-5 text-pearl sm:min-h-[240px] md:min-h-[300px] md:p-8"
                 >
-                  <span className="kicker hidden text-rose sm:block">{r.where}</span>
-                  <span>
+                  {/* That page's header photo. Decorative here, since the link is named by its text. */}
+                  <Image
+                    src={r.image.src}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1240px) 580px, 50vw"
+                    {...blurProps(r.image.src)}
+                    className="-z-20 object-cover opacity-70 transition duration-700 ease-out group-hover:opacity-100 group-focus-visible:opacity-100 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
+                  />
+                  {/* Stays put on hover, so the words keep their contrast however bright the photo gets. */}
+                  <span aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/95 via-ink/70 via-55% to-ink/5" />
+                  <span className="[text-shadow:0_1px_10px_rgba(0,0,0,0.85)]">
+                    <span className="kicker mb-2 hidden text-rose-soft sm:block">{r.where}</span>
                     <h3 className="display text-[1.35rem] leading-tight md:text-[2rem]">{r.navName}</h3>
-                    <span className="mt-2 hidden max-w-[40ch] text-[0.95rem] text-pearl/75 sm:block">{r.benefit}</span>
+                    <span className="mt-2 hidden max-w-[40ch] text-[0.95rem] text-pearl/90 sm:block">{r.benefit}</span>
                   </span>
                 </Link>
               </Fade>
