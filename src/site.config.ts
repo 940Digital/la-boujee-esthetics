@@ -569,14 +569,6 @@ export const images = {
     height: 935,
     aspect: "3 / 2",
   },
-  /** Luggage photo, beside "Getting your space ready" on Mobile Service (Laurel asked to keep using it). */
-  luggage: {
-    src: "/photos/vintage-suitcases.jpg",
-    alt: "Two vintage suitcases, one leather and one trimmed with stitching and metal corners",
-    width: 1500,
-    height: 1000,
-    aspect: "3 / 2",
-  },
   studio: {
     src: "/photos/towel-tea-light-tulips-still-life.jpg",
     alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",

@@ -38,11 +38,16 @@ export function ContactSheet() {
   return (
     <section aria-labelledby="sheet-title" className="bg-pearl-2 py-24 md:py-32">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
-        <Reveal>
-          <p className="kicker text-rose-ink">The inspiration</p>
-          <h2 id="sheet-title" className="display mt-4 text-[clamp(2.6rem,1.6rem+3.6vw,5rem)] text-ink">
-            The Old Hollywood Look
-          </h2>
+        <Reveal className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
+          <div>
+            <p className="kicker text-rose-ink">The inspiration</p>
+            <h2 id="sheet-title" className="display mt-4 text-[clamp(2.6rem,1.6rem+3.6vw,5rem)] text-ink">
+              The Old Hollywood Look
+            </h2>
+          </div>
+          <p className="max-w-[40ch] text-graphite">
+            The classic Hollywood style that inspired Lá Boujee: soft waves, pinned curls and glowing skin.
+          </p>
         </Reveal>
 
         <Reveal delay={0.1} className="mt-12">
