@@ -5,6 +5,7 @@ Stock photos are from Unsplash (free under the Unsplash License, no attribution 
 | File | Unsplash photo id |
 | --- | --- |
 | vintage-finger-waves-portrait.jpg (homepage cover) | 1654168080461-87e8081d68c7 |
+| vintage-suitcases.jpg (Mobile Service) | 1762883691346-0bf3da20c4b7 |
 | hand-reaching-for-cream-jar.jpg | 1552046122-03184de85e08 (cropped above a branded sheet mask) |
 | facial-cleanser-rinse.jpg (Services and Prices hero) | 1785464430198-db2994acbcbd |
 | facial-cream-mask-brush.jpg | 1616394584738-fc6e612e71b9 |
@@ -30,7 +31,7 @@ Before and after photos must show in FULL COLOR (client request 2026-12-07). pre
 ## Added 2026-12-07 (sent by Laurel via Owen)
 
 - old-hollywood-film-strips-palace.jpg and old-hollywood-film-strips-roxy.jpg: ChatGPT-made film-strip collages, B&W. Inspiration only, never presented as her work or clients. The homepage "Old Hollywood Look" section was removed (Owen, 2026-12-07); the palace one now sits on About and the roxy one on Book and Contact.
-- vintage-dressing-room-vanity.jpg: home visits photo, replaced the suitcases. The original showed a "Bette Davis" name sign and writing on the door; both were removed (crop and retouch). Source and rights of the photo are unconfirmed.
+- vintage-dressing-room-vanity.jpg: home visits photo, replaced the suitcases. The original showed a "Bette Davis" name sign and writing on the door; both were removed (crop and retouch). It came from ChatGPT (Laurel's share link, titled "Bette Davis Vintage Vanity Room", seen 2026-12-08).
 
 ## Added 2026-12-08: vintage Hollywood portraits
 
@@ -51,3 +52,9 @@ Laurel says she found all of these labeled public domain (relayed 2026-12-08, no
 The homepage film strip was removed 2026-12-07 and restored 2026-12-08 with these five portraits only (Owen).
 
 Actress photos are kept off the service pages (Services and Prices, Facials, Waxing, Brows and Lashes): Owen, 2026-12-08.
+
+vintage-suitcases.jpg (the luggage photo) was dropped when the new vanity arrived and restored 2026-12-08 at Laurel's request; it now sits beside "Getting your space ready" on Mobile Service.
+
+## Wikimedia Commons check, 2026-12-08
+
+Laurel got the portraits from commons.wikimedia.org. The six actress photos in use match Commons files labeled public domain. Five give a source and a reason (not renewed, or no notice). The Ingrid Bergman file (gallery-sheer-headscarf.jpg) is NOT reliable: it claims "own work" for a 1942 photo, has an unknown author and carries a second, conflicting license. Public domain covers copyright only, not use of a likeness in a business.
