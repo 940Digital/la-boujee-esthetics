@@ -26,6 +26,8 @@ export type ImageSlot = {
   height: number;
   /** CSS aspect-ratio, kept in sync with width/height. */
   aspect: string;
+  /** CSS object-position for page headers, where phones crop tall photos. */
+  focus?: string;
 };
 
 export type ServiceSlug = "facials" | "waxing" | "brows-and-lashes";
@@ -329,10 +331,10 @@ export const services: Service[] = [
     ],
     detail: {
       image: {
-        src: "/photos/hand-reaching-for-cream-jar.jpg",
-        alt: "A hand reaching for an open jar of cream beside a small dropper bottle, in soft shadow",
-        width: 1200,
-        height: 1500,
+        src: "/photos/hollywood-portrait-platinum-curls.jpg",
+        alt: "Black and white vintage Hollywood portrait of a woman with platinum curls and glowing skin, looking over her shoulder",
+        width: 779,
+        height: 974,
         aspect: "4 / 5",
       },
     },
@@ -395,10 +397,10 @@ export const services: Service[] = [
     ],
     detail: {
       image: {
-        src: "/photos/towel-tea-light-tulips-still-life.jpg",
-        alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",
-        width: 1500,
-        height: 1000,
+        src: "/photos/hollywood-portrait-white-halter-gown.jpg",
+        alt: "Black and white vintage Hollywood portrait of a woman in a white halter gown seated on a striped sofa",
+        width: 814,
+        height: 1018,
         aspect: "4 / 5",
       },
     },
@@ -513,13 +515,14 @@ export const services: Service[] = [
 /* ------------------------------------------------------------------ */
 
 export const images = {
-  /** Services and Prices hero (stock stand-in). */
+  /** Services and Prices hero (vintage Hollywood portrait). */
   servicesCover: {
-    src: "/photos/facial-cleanser-rinse.jpg",
-    alt: "Black and white profile of a woman with eyes closed, rinsing a foamy cleanser from her face",
-    width: 1200,
-    height: 1500,
+    src: "/photos/hollywood-portrait-off-shoulder-gown.jpg",
+    alt: "Black and white vintage Hollywood portrait of a woman with dark curls, a jeweled necklace and an off-shoulder gown",
+    width: 819,
+    height: 1024,
     aspect: "4 / 5",
+    focus: "50% 0%",
   },
   /** About hero (stock stand-in, no face so it never reads as Laurel). */
   aboutCover: {
@@ -537,12 +540,12 @@ export const images = {
     height: 1000,
     aspect: "3 / 2",
   },
-  /** Book and Contact body photo (stock stand-in). */
+  /** Book and Contact body photo (vintage Hollywood portrait). */
   bookBody: {
-    src: "/photos/towel-tea-light-tulips-still-life.jpg",
-    alt: "A rolled towel, a plain pump bottle, a lit tea light and tulips on a white table",
-    width: 1500,
-    height: 1000,
+    src: "/photos/hollywood-portrait-long-waves.jpg",
+    alt: "Black and white vintage Hollywood portrait of a woman with long side-swept waves resting her chin near her knee",
+    width: 670,
+    height: 838,
     aspect: "4 / 5",
   },
   /** Homepage cover. Full 4:5 frame of the finger-waves portrait (stock). */
@@ -575,6 +578,14 @@ export const images = {
     width: 1500,
     height: 1000,
     aspect: "3 / 2",
+  },
+  /** Portrait beside the homepage questions (vintage Hollywood). */
+  homeQuestions: {
+    src: "/photos/hollywood-portrait-braided-updo.jpg",
+    alt: "Black and white vintage Hollywood portrait of a woman with defined brows, a braided updo and a velvet choker",
+    width: 702,
+    height: 878,
+    aspect: "4 / 5",
   },
   /** Film-strip collage on the About page (sent by Laurel). */
   aboutFilm: {

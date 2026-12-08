@@ -2,6 +2,7 @@ import { Cover } from "@/components/editorial/Cover";
 import { Acts, CloseUp, Lookbook, HomeOrStudio, Profile, QandA } from "@/components/editorial/Spreads";
 import { homeFaqs } from "@/lib/faq";
 import { pageMetadata } from "@/lib/seo";
+import { images } from "@/site.config";
 
 export const metadata = pageMetadata({
   title: "Facials, Waxing and Lash Lifts in Denton, TX | Lá Boujee",
@@ -22,7 +23,7 @@ export default function HomePage() {
       <HomeOrStudio />
       <Lookbook />
       <Acts />
-      <QandA faqs={homeFaqs} tone="light" />
+      <QandA faqs={homeFaqs} tone="light" photo={images.homeQuestions} />
       <CloseUp />
     </>
   );

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { business, images, linkServicePages, onePage, services } from "@/site.config";
+import { business, images, linkServicePages, onePage, services, type ImageSlot as Slot } from "@/site.config";
 import type { Faq } from "@/lib/faq";
 import { ImageSlot } from "../ImageSlot";
 import { BookButton } from "../BookButton";
@@ -256,6 +256,7 @@ export function QandA({
   kicker = "Good to know",
   id = "questions",
   tone = "dark",
+  photo,
 }: {
   faqs: Faq[];
   title?: string;
@@ -263,6 +264,8 @@ export function QandA({
   id?: string;
   /** Pick whichever keeps the page alternating between light and dark sections. */
   tone?: "dark" | "light";
+  /** Optional portrait beside the questions; they drop to one column to make room. */
+  photo?: Slot;
 }) {
   const light = tone === "light";
   const schema = {
@@ -287,7 +290,15 @@ export function QandA({
           </div>
         </Reveal>
         <RuleDraw className={`mt-10 ${light ? "bg-ink/25" : "bg-silver/40"}`} />
-        <div className="mt-10 gap-14 md:columns-2">
+        <div className={photo ? "mt-10 grid gap-12 lg:grid-cols-[minmax(0,380px)_1fr] lg:gap-20" : "mt-10"}>
+          {photo ? (
+            <Fade className="mx-auto w-full max-w-[300px] lg:max-w-none">
+              <div className="border border-silver-ink/50 p-2 lg:sticky lg:top-28">
+                <ImageSlot slot={photo} sizes="(min-width: 1024px) 380px, 300px" />
+              </div>
+            </Fade>
+          ) : null}
+          <div className={photo ? "" : "gap-14 md:columns-2"}>
           {faqs.map((f, i) => (
             <Reveal key={f.q} delay={(i % 2) * 0.08} className="mb-10 break-inside-avoid">
               <h3 className="display text-[1.45rem] leading-snug">
@@ -306,6 +317,7 @@ export function QandA({
               </div>
             </Reveal>
           ))}
+          </div>
         </div>
       </div>
     </section>

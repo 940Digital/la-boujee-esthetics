@@ -1,6 +1,6 @@
 # Photo sources
 
-All photos are from Unsplash (free under the Unsplash License, no attribution required), chosen for a 1940s and 50s studio-glamour look. Files are stored already converted to black and white (smaller, no CSS filter needed); run `node scripts/prepare-photos.mjs` after adding or replacing one. Each was cropped to its slot's aspect ratio. Original page: `https://unsplash.com/photos/<id>`.
+Stock photos are from Unsplash (free under the Unsplash License, no attribution required), chosen for a 1940s and 50s studio-glamour look. Files are stored already converted to black and white (smaller, no CSS filter needed); run `node scripts/prepare-photos.mjs` after adding or replacing one. Each was cropped to its slot's aspect ratio. Original page: `https://unsplash.com/photos/<id>`.
 
 | File | Unsplash photo id |
 | --- | --- |
@@ -9,13 +9,11 @@ All photos are from Unsplash (free under the Unsplash License, no attribution re
 | tinting-brow-close-up.jpg | 1685702673311-e7c4ce28e561 |
 | warm-wax-ribbon.jpg | 1696192410531-dc179772a0e8 (cropped above the branded jar) |
 | curled-natural-lashes.jpg | 1548902378-2ec44c906391 |
-| hand-reaching-for-cream-jar.jpg | 1552046122-03184de85e08 (cropped above a branded sheet mask) |
 | towel-tea-light-tulips-still-life.jpg | 1540555700478-4be289fbecef |
-| facial-cleanser-rinse.jpg (Services and Prices hero) | 1785464430198-db2994acbcbd |
 | rolled-towels-tea-lights.jpg (About hero) | 1706795033917-dee116e7cba2 |
 | vintage-rotary-telephone.jpg (Book and Contact hero) | 1525598912003-663126343e1f |
 
-Each inner page has one hero and one body photo. Body photos: hand-reaching-for-cream-jar.jpg (Facials), towel-tea-light-tulips-still-life.jpg (Waxing, Book and Contact), brow-mapping-diagram.jpg (Brows, Laurel's own), laurel-porter-esthetician-denton-tx.jpg (About, Laurel's own). Every stock photo is a stand-in until Laurel sends her own studio and treatment photos.
+Each inner page has one hero and one body photo. Body photos: hollywood-portrait-platinum-curls.jpg (Facials), hollywood-portrait-white-halter-gown.jpg (Waxing), hollywood-portrait-long-waves.jpg (Book and Contact), brow-mapping-diagram.jpg (Brows, Laurel's own), laurel-porter-esthetician-denton-tx.jpg (About, Laurel's own). Every stock photo is a stand-in until Laurel sends her own studio and treatment photos.
 
 ## Client photos (not stock)
 
@@ -31,3 +29,15 @@ Before and after photos must show in FULL COLOR (client request 2026-12-07). pre
 
 - old-hollywood-film-strips-palace.jpg and old-hollywood-film-strips-roxy.jpg: ChatGPT-made film-strip collages, B&W. Inspiration only, never presented as her work or clients. The homepage "Old Hollywood Look" section was removed (Owen, 2026-12-07); the palace one now sits on About and the roxy one on Book and Contact.
 - vintage-dressing-room-vanity.jpg: home visits photo, replaced the suitcases. The original showed a "Bette Davis" name sign and writing on the door; both were removed (crop and retouch). Source and rights of the photo are unconfirmed.
+
+## Added 2026-12-08: vintage Hollywood portraits
+
+From the zip "Lá Boujee Esthetics photos (from Laurel, Dec 7)". These are real actresses. Rights are NOT cleared (photo copyright and the estates' control of commercial use of a likeness). Never caption them as clients or results, and keep their names out of site copy, alt text and file names so nothing reads as an endorsement. Remove on any complaint.
+
+| File | Who | Where |
+| --- | --- | --- |
+| hollywood-portrait-off-shoulder-gown.jpg | Hedy Lamarr, 1948 | Services and Prices hero |
+| hollywood-portrait-platinum-curls.jpg | Jean Harlow, 1933 (Hurrell) | Facials |
+| hollywood-portrait-white-halter-gown.jpg | Rita Hayworth, Blood and Sand | Waxing |
+| hollywood-portrait-long-waves.jpg | Lauren Bacall, 1945 | Book and Contact |
+| hollywood-portrait-braided-updo.jpg | Ava Gardner, Show Boat 1951 | Homepage, beside the questions |
