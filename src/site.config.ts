@@ -10,7 +10,7 @@
  * Verified facts (from the owner, safe to show):
  *   - Owner: Laurel Porter, licensed esthetician in the State of Texas, insured, solo practice
  *   - Studio: 1100 Dallas Dr, Denton, TX 76205, inside Burgess Chiropractic office
- *   - Available Monday through Saturday (times not given yet)
+ *   - Hours: Monday to Friday 9am to 9pm, Saturday 9am to 6pm, closed Sunday
  *   - Home visits, no travel fee (travel arranged by contacting her)
  *   - Where each treatment happens (see services[].offerings)
  *   - The price menu (priceMenu below)
@@ -127,10 +127,11 @@ export const business = {
   /** Optional form endpoint (Formspree, Basin, etc). Empty hides the form. */
   CONTACT_FORM_ENDPOINT: "",
 
-  /** Days she is available. Shown as "Monday through Saturday, by appointment". */
-  DAYS: "Monday through Saturday",
-  /** Opening and closing times. Hidden until filled in. */
-  HOURS_TIMES: "[HOURS: opening and closing times, e.g. 9am to 6pm]",
+  /** Opening hours, in 24-hour time. Sunday is closed. Drives the visible text and the schema. */
+  HOURS: [
+    { label: "Monday through Friday", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "21:00", text: "9am to 9pm" },
+    { label: "Saturday", days: ["Saturday"], opens: "09:00", closes: "18:00", text: "9am to 6pm" },
+  ],
 
   /** Bio paragraphs in her own words. Straight apostrophes only (see the body font). */
   OWNER_BIO: [

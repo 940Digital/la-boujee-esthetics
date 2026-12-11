@@ -72,9 +72,12 @@ function businessSchema() {
     ...(directionsHref() ? { hasMap: directionsHref() } : {}),
     // Denton, Denton County and every town she travels to for home visits.
     areaServed: areaServed(true),
-    // Days only for now. Once her times are known, switch to
-    // openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: [...], opens: "09:00", closes: "17:00" }.
-    openingHours: "Mo-Sa",
+    openingHoursSpecification: business.HOURS.map((h) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: h.days,
+      opens: h.opens,
+      closes: h.closes,
+    })),
     paymentAccepted: "Cash, Venmo, Zelle, Visa, Mastercard",
     priceRange: priceRange(),
     founder: { "@type": "Person", name: business.OWNER_NAME, jobTitle: "Licensed Esthetician" },

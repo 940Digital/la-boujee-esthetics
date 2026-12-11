@@ -36,8 +36,8 @@ export function SiteFooter() {
             <p className="mt-4 text-pearl/85">
               Contact me for travel arrangements. No travel fee.
             </p>
-            <h2 className={`${col} mt-6`}>Available</h2>
-            <p className="mt-4 text-pearl/85">{availability()}</p>
+            <h2 className={`${col} mt-6`}>Hours</h2>
+            <p className="mt-4 whitespace-pre-line text-pearl/85">{availability()}</p>
           </div>
           <div>
             <h2 className={col}>Contact</h2>

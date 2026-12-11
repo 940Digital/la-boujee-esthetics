@@ -71,10 +71,10 @@ export function directionsHref(): string | null {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress())}`;
 }
 
-/** "Monday through Saturday, by appointment", with times added once they're known. */
+/** One line per opening-hours row, then the closed day. Render with whitespace-pre-line. */
 export function availability(): string {
-  const times = isPlaceholder(business.HOURS_TIMES) ? "" : `, ${business.HOURS_TIMES}`;
-  return `${business.DAYS}${times}, by appointment`;
+  const open = business.HOURS.map((h) => `${h.label}, ${h.text}`);
+  return [...open, "Closed Sunday", "By appointment"].join("\n");
 }
 
 export function getService(slug: ServiceSlug): Service {

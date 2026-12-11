@@ -12,7 +12,7 @@ Nothing on the site was invented. Everything shown comes from Laurel, or is gene
 | Phone, email | 214.893.4272, LaBoujeeEsthetics@gmail.com | Header, footer, Book and Contact, home close-up, schema |
 | Studio address | `STUDIO_ADDRESS` 1100 Dallas Dr, `CITY` Denton, `STATE` TX, `POSTAL_CODE` 76205 | Footer, Book and Contact (with a Google Maps "Get directions" link), About, schema |
 | Location note | `LOCATION_NOTE` "Inside Burgess Chiropractic Office" | Cover, home, footer, Book and Contact, Waxing |
-| Days | `DAYS` Monday through Saturday, shown as "Monday through Saturday, by appointment" | Footer, Book and Contact, schema `openingHours: "Mo-Sa"` |
+| Hours | `HOURS` Monday to Friday 9am to 9pm, Saturday 9am to 6pm, closed Sunday | Footer, Book and Contact, schema `openingHoursSpecification` |
 | Service area | `SERVICE_AREA`: the 15 towns, in her order. Replaces the old travel radius | Mobile Service (one list), footer and Book and Contact (summary), schema `areaServed` |
 | Travel fee | `policies.TRAVEL_FEE` "No travel fee for home visits." | Mobile Service, Services and Prices, Book and Contact, cover |
 | Cancellation | `policies.CANCELLATION` 24 hours | Services and Prices, Book and Contact |
@@ -26,7 +26,6 @@ Nothing on the site was invented. Everything shown comes from Laurel, or is gene
 | --- | --- | --- |
 | `BOOKING_URL` | Link to her online booking page (Square, Vagaro, GlossGenius, etc.) | Every "Book Your Appointment" button goes there. Until then they go to /book, which lists call, text and email |
 | `INSTAGRAM_URL`, `INSTAGRAM_HANDLE` | Her Instagram profile link and handle | Appears in the footer, contact details and schema `sameAs` |
-| `HOURS_TIMES` | Opening and closing times, e.g. "9am to 6pm" | Added to "Monday through Saturday, ..." everywhere. In `src/app/layout.tsx`, switch `openingHours` to `openingHoursSpecification` with `opens` and `closes` (see the code comment) |
 | `OWNER_BIO` | Two short paragraphs in her own words (first person) | Appear on the About page under the facts already there |
 | `images.ownerPortrait` | A portrait of Laurel (4:5). Stock can't stand in for her | Replaces the brand panel (her monogram on wine) on Home and About. The panel is hidden on phones while it's a placeholder |
 | Her own photos | Studio, home setup, treatment and results photos | Replace the stock photos (see Photos below) |

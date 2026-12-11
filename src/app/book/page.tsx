@@ -153,8 +153,8 @@ export default function BookPage() {
             </Reveal>
             <Reveal delay={0.08}>
               <div className={box}>
-                <h3 className="kicker text-rose-ink">Available</h3>
-                <p className="mt-3 text-ink">{availability()}</p>
+                <h3 className="kicker text-rose-ink">Hours</h3>
+                <p className="mt-3 whitespace-pre-line text-ink">{availability()}</p>
               </div>
             </Reveal>
             <Reveal>
